@@ -1,455 +1,1130 @@
 {
- "updated": "2026-12-11T11:22:01.863963+00:00",
+ "updated": "2026-12-12T04:24:24.743355+00:00",
  "items": [
   {
-   "title": "Rusya’nın 11 aylık bütçe açığı 4,7 trilyon rubleyi aştı",
-   "link": "https://www.aa.com.tr/tr/dunya/rusya-nin-11-aylik-butce-acigi-4-7-trilyon-rubleyi-asti/4155660",
-   "summary": "Rusya’nın federal bütçesi, ocak-kasım döneminde 4 trilyon 721 milyar ruble (yaklaşık 57 milyar dolar) açık verdi.",
+   "title": "ABD Senatosu, hükümetin kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-hukumetin-kapanmasini-onlemeye-yonelik-gecici-butce-tasarisini-onayladi/4156440",
+   "summary": "ABD Senatosu, federal hükümetin finansman yetersizliği nedeniyle kapanmasını önlemeye yönelik geçici bütçe tasarısını onayladı.",
    "source": "AA",
    "category": "Gündem",
    "image": null,
-   "published": "2026-12-11T11:15:55+00:00"
+   "published": "2026-12-12T03:23:37+00:00"
   },
   {
-   "title": "Bartın'daki maden kazasında can kaybı 3'e çıktı: Olayla ilgili neler biliniyor?",
-   "link": "https://www.bbc.com/turkce/articles/c9kgm7vz3k1mo?at_medium=RSS&at_campaign=rss",
-   "summary": "Bartın'ın Amasra ilçesinde Hattat Holding'e Hema Enerji ait maden ocağında meydana gelen kaza sonucu üç işçi hayatını kaybetti. Yaralanan 13 işçinin hastanede tedavileri sürüyor.",
+   "title": "UKMTO: Hürmüz Boğazı'ndan geçen tankere belirlenemeyen bir mühimmat isabet etti",
+   "link": "https://www.aa.com.tr/tr/dunya/ukmto-hurmuz-bogazindan-gecen-tankere-belirlenemeyen-bir-muhimmat-isabet-etti/4156436",
+   "summary": "İngiltere Deniz Ticareti Operasyonları Kurumu (UKMTO), Hürmüz Boğazı'ndan çıkış yapan bir tankere belirlenemeyen bir mühimmatın isabet ettiğini bildirdi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-12T01:31:11+00:00"
+  },
+  {
+   "title": "Original 21: Yunanistan bayrağı kaldırmayı reddeden AEK taraftar grubu",
+   "link": "https://www.bbc.com/turkce/articles/c6kgr8dgpvlpo?at_medium=RSS&at_campaign=rss",
+   "summary": "Galatasaray'ın deplasmanda AEK ile oynadığı Şampiyonlar Ligi maçı, futboldan çok karşılaşma sonundaki kavgalarla tarihe geçti. Maçta bir dikkat çeken olay ise dağıtılan Yunanistan bayraklarını kaldırmayı reddededen AEK…",
    "source": "BBC Türkçe",
    "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/390a/live/d758d590-f553-11f1-a3b0-edb0cfb0b68a.jpg",
-   "published": "2026-12-11T11:15:41+00:00"
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b4ec/live/4b6f0350-f563-11f1-87e6-5905f318c370.jpg",
+   "published": "2026-12-12T00:15:39+00:00"
   },
   {
-   "title": "Gazze'ye ilişkin paylaşımı nedeniyle mahkum edilen AP milletvekili Hassan karara itiraz etti",
-   "link": "https://www.aa.com.tr/tr/dunya/gazzeye-iliskin-paylasimi-nedeniyle-mahkum-edilen-ap-milletvekili-hassan-karara-itiraz-etti/4155658",
-   "summary": "Avrupa Parlamentosunun (AP) Filistin asıllı Fransız milletvekili Rima Hassan, Gazze'ye ilişkin sosyal medya paylaşımı nedeniyle Fransa'da \"terör propagandası\" suçundan mahkum edildiği karara itiraz etti.",
+   "title": "Ahmet Türk ve Sofya Alağaş'ın göreve iadesi: Kayyum uygulamasına son verilecek mi?",
+   "link": "https://www.bbc.com/turkce/articles/ckjwjxdjg0d1o?at_medium=RSS&at_campaign=rss",
+   "summary": "Yerlerine kayyum atanan Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edilmesi, kayyum uygulamasına son verilmesine yönelik yasal düzenleme tartışmasını…",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/990d/live/2fde2460-f5b1-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-12T00:14:36+00:00"
+  },
+  {
+   "title": "ABD'de bir camiye düzenlenen silahlı saldırıda bir kişi hayatını kaybetti",
+   "link": "https://www.bbc.com/turkce/articles/c3pw49r7n5q0o?at_medium=RSS&at_campaign=rss",
+   "summary": "Ülkenin kuzeydoğusundaki Wisconsin eyaletindeki İslami Dava Merkezi'nde meydana gelen silahlı saldırıda bir kişi öldü, bir kişi de yaralandı.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/eda7/live/ab22ca40-f5ac-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-12T00:11:32+00:00"
+  },
+  {
+   "title": "Netanyahu'dan İsrail'de hükümetin yakında düşeceği, kendisinin yeniden iktidara geleceği iddiası",
+   "link": "https://www.aa.com.tr/tr/dunya/netanyahudan-israilde-hukumetin-yakinda-dusecegi-kendisinin-yeniden-iktidara-gelecegi-iddiasi/4156427",
+   "summary": "İsrail'de eski başbakan Binyamin Netanyahu, Gadi Eisenkot liderliğindeki yeni koalisyon hükümetinin yakında düşeceğini ve kendisinin yeniden iktidara geleceğini öne sürdü.",
    "source": "AA",
    "category": "Gündem",
    "image": null,
-   "published": "2026-12-11T11:15:07+00:00"
+   "published": "2026-12-11T23:37:32+00:00"
   },
   {
-   "title": "Doğuştan işitme engelli 1 yaşındaki Aybars biyonik kulakla ilk kez seslerle tanıştı",
-   "link": "https://www.aa.com.tr/tr/gundem/dogustan-isitme-engelli-1-yasindaki-aybars-biyonik-kulakla-ilk-kez-seslerle-tanisti/4155655",
-   "summary": "Doğuştan ileri derecede işitme kaybı bulunan 1 yaşındaki Aybars Latifoğlu, \"biyonik kulak\" olarak bilinen koklear implantın aktive edilmesiyle ilk kez seslerle tanıştı.",
+   "title": "Trump, \"süper zeka\" çağına yönelik siber güvenlik memorandumunu imzaladı",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/trump-super-zeka-cagina-yonelik-siber-guvenlik-memorandumunu-imzaladi/4156426",
+   "summary": "ABD Başkanı Donald Trump, federal kurumların ve kritik altyapının \"süper zeka\" (yapay zeka) teknolojilerinin imkanlarından yararlanılarak siber tehditlere karşı korunmasını öngören ulusal güvenlik memorandumunu imzaladı.",
    "source": "AA",
    "category": "Gündem",
    "image": null,
-   "published": "2026-12-11T11:08:09+00:00"
+   "published": "2026-12-11T23:37:30+00:00"
   },
   {
-   "title": "TBMM Başkanı Kurtulmuş: Yeni Suriye’nin güçlü bir şekilde yoluna devam etmesi en büyük arzumuzdur",
-   "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-yeni-suriye-nin-guclu-bir-sekilde-yoluna-devam-etmesi-en-buyuk-arzumuzdur/4155649",
-   "summary": "TBMM Başkanı Numan Kurtulmuş, “Yeni Suriye'nin demokratik çoğulculuk içerisinde oluşturulması ve güçlü bir şekilde yoluna devam etmesi en büyük arzumuzdur.” dedi.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T11:02:51+00:00"
-  },
-  {
-   "title": "Numan Kurtulmuş: Suriye Halk Meclisine çok büyük sorumluluklar düşüyor",
-   "link": "https://www.trthaber.com/haber/gundem/numan-kurtulmus-suriye-halk-meclisine-cok-buyuk-sorumluluklar-dusuyor-966248.html",
-   "summary": "Türkiye Büyük Millet Meclisi TBMM Başkanı Numan Kurtulmuş, \"Yeni Suriye'nin demokratik çoğulculuk içerisinde oluşturulması ve güçlü bir şekilde yoluna devam etmesi en büyük arzumuzdur. Suriye'nin bu çoğulcu demokratik…",
+   "title": "'Trump 2027 öncesi Küba'ya askeri müdahalede bulunabilir' iddiası",
+   "link": "https://www.trthaber.com/haber/dunya/trump-2027-oncesi-kubaya-askeri-mudahalede-bulunabilir-iddiasi-966299.html",
+   "summary": "ABD basınında, Başkan Donald Trump'ın \"Venezuela örneğini temel alarak\" 2027 yılı öncesinde Küba'ya askeri müdahalede bulunabileceği iddia edildi.",
    "source": "TRT Haber",
    "category": "Gündem",
    "image": null,
-   "published": "2026-12-11T10:58:00+00:00"
+   "published": "2026-12-11T23:24:00+00:00"
+  },
+  {
+   "title": "'Eğitim Süreçlerinin Güvenliği' konulu genelge Resmi Gazete'de",
+   "link": "https://www.trthaber.com/haber/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede-966298.html",
+   "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı. Okul çevresinde öğrencilerin güvenliğini tehdit eden alanlar ile seyyar satıcılar ve öğrenci servis araçlarına yönelik…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T23:19:00+00:00"
+  },
+  {
+   "title": "Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı",
+   "link": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
+   "summary": "İmamoğlu İnşaat'a yönelik yürütülen soruşturma kapsamında gözaltına alınan Ekrem İmamoğlu'nun kuzeni Mevlüt İmamoğlu tutuklandı.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a96/live/d8df2b80-f463-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-11T22:54:39+00:00"
+  },
+  {
+   "title": "ABD Başkanı Trump'ın, 2027 öncesi Küba'ya askeri müdahalede bulunabileceği iddiası",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trumpin-2027-oncesi-kubaya-askeri-mudahalede-bulunabilecegi-iddiasi/4156411",
+   "summary": "ABD basınında, Başkan Donald Trump'ın \"Venezuela örneğini temel alarak\" 2027 yılı öncesinde Küba'ya askeri müdahalede bulunabileceği iddia edildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T22:28:19+00:00"
+  },
+  {
+   "title": "Cezayir Cumhurbaşkanı: Fransa, Cezayir’deki sömürgecilik döneminde soykırım boyutunda suçlar işledi",
+   "link": "https://www.aa.com.tr/tr/dunya/cezayir-cumhurbaskani-fransa-cezayir-deki-somurgecilik-doneminde-soykirim-boyutunda-suclar-isledi/4156408",
+   "summary": "Cezayir Cumhurbaşkanı Abdülmecid Tebbun, Fransa'nın ülkesindeki sömürge yönetimi sırasında işlediği suçların soykırım boyutuna ulaştığını belirterek, Fransız sömürgeciliğini \"tarihe utanç veren kanlı bir sömürgecilik\"…",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T22:23:28+00:00"
+  },
+  {
+   "title": "WSJ: Riyad, İsrail ile ilişki kurmazsa ABD ile sivil nükleer teknoloji anlaşması askıya alınacak",
+   "link": "https://www.aa.com.tr/tr/dunya/wsj-riyad-israil-ile-iliski-kurmazsa-abd-ile-sivil-nukleer-teknoloji-anlasmasi-askiya-alinacak/4156406",
+   "summary": "ABD'nin, Riyad-Washington arasında imzalanan sivil nükleer teknoloji anlaşmasını, Suudi Arabistan'ın İsrail ile diplomatik ilişki kurmaması halinde, nihai hale getirmeyeceği iddia edildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T22:12:20+00:00"
+  },
+  {
+   "title": "New York Fed, rezerv yönetimi alımlarına yeniden başlayacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/new-york-fed-rezerv-yonetimi-alimlarina-yeniden-baslayacak/4156405",
+   "summary": "ABD Merkez Bankasının (Fed) New York Şubesi, 14 Aralık-14 Ocak 2027 döneminde yaklaşık 10 milyar dolarlık rezerv yönetimi alımı gerçekleştirmeyi planladığını bildirdi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T22:12:10+00:00"
+  },
+  {
+   "title": "ABD'de Maryland siber saldırılar nedeniyle acil durum ilan eden ilk eyalet oldu",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-maryland-siber-saldirilar-nedeniyle-acil-durum-ilan-eden-ilk-eyalet-oldu/4156404",
+   "summary": "ABD'de son dönemde eyaletlere yönelik siber saldırılar sonrası, Maryland bu konuda acil durum ilan eden ilk eyalet oldu.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T22:05:38+00:00"
+  },
+  {
+   "title": "Ukrayna Devlet Başkanı Zelenskiy, ABD Başkanı Trump'ı ülkesine davet ettiğini belirtti",
+   "link": "https://www.aa.com.tr/tr/dunya/ukrayna-devlet-baskani-zelenskiy-abd-baskani-trumpi-ulkesine-davet-ettigini-belirtti/4156399",
+   "summary": "Ukrayna Devlet Başkanı Volodimir Zelenskiy, ABD Başkanı Donald Trump'ı ülkesine davet ettiğini bildirdi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:54:34+00:00"
+  },
+  {
+   "title": "İskilip Kaymakamlığından 5,5 büyüklüğündeki depremle ilgili hasar tespit çalışmalarına ilişkin açıklama",
+   "link": "https://www.aa.com.tr/tr/gundem/iskilip-kaymakamligindan-5-5-buyuklugundeki-depremle-ilgili-hasar-tespit-calismalarina-iliskin-aciklama/4156395",
+   "summary": "Çorum'un İskilip ilçesinde meydana gelen 5,5 büyüklüğündeki depremin ardından yürütülen çalışmalar kapsamında 115 az hasarlı bina ile 3 ağır hasarlı yapının tespit edildiği bildirildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:49:49+00:00"
+  },
+  {
+   "title": "Ticaret ile Kültür ve Turizm bakanlıklarının 2027 yılı bütçeleri TBMM Genel Kurulunda kabul edildi",
+   "link": "https://www.trthaber.com/haber/gundem/ticaret-ile-kultur-ve-turizm-bakanliklarinin-2027-yili-butceleri-tbmm-genel-kurulunda-kabul-edildi-966297.html",
+   "summary": "TBMM Genel Kurulunda, Ticaret ile Kültür ve Turizm bakanlıklarının 2027 yılı bütçeleri kabul edildi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:45:00+00:00"
+  },
+  {
+   "title": "'İmamoğlu çıkar amaçlı suç örgütü' soruşturmasında 11 zanlı tutuklandı",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-cikar-amacli-suc-orgutu-sorusturmasinda-11-zanli-tutuklandi-966296.html",
+   "summary": "\"İmamoğlu çıkar amaçlı suç örgütü\"ne yönelik soruşturma kapsamında, suçtan elde edilen gelirlerin kripto para platformları aracılığıyla yurt dışına aktarıldığı iddiasına ilişkin gözaltına alınan 11 şüpheli tutuklandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:39:00+00:00"
+  },
+  {
+   "title": "Judo Milli Takımlar Teknik Direktörü Mesut Kapan: Büyükler Avrupa Takımlar Şampiyonası'nda ekibimiz üçüncü oldu",
+   "link": "https://www.aa.com.tr/tr/spor/judo-milli-takimlar-teknik-direktoru-mesut-kapan-buyukler-avrupa-takimlar-sampiyonasinda-ekibimiz-ucuncu-oldu/4156371",
+   "summary": "",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:18:17+00:00"
+  },
+  {
+   "title": "Kış aylarında yatak odası sıcaklığı uyku kalitesini etkiliyor",
+   "link": "https://www.aa.com.tr/tr/gundem/kis-aylarinda-yatak-odasi-sicakligi-uyku-kalitesini-etkiliyor/4156370",
+   "summary": "Kış aylarında soğuk havanın etkisiyle evlerin fazla ısıtılması uyku kalitesini olumsuz etkileyebilirken, uzmanlar yatak odası sıcaklığının 19-20 derece civarında tutulmasını ve uyku öncesinde ortam ışığının…",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:17:46+00:00"
+  },
+  {
+   "title": "İngiltere'den Eurofighter'lara yaklaşık 4 milyar sterlinlik yapay zeka, lazer ve 3 boyutlu yazıcı yatırımı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ingiltereden-eurofighterlara-yaklasik-4-milyar-sterlinlik-yapay-zeka-lazer-ve-3-boyutlu-yazici-yatirimi/4156368",
+   "summary": "İngiltere, Eurofighter Typhoon savaş uçaklarının geliştirilmesi, dayanıklılığının artırılması ve bakımı amacıyla yapay zeka, lazer ve 3 boyutlu yazıcı teknolojilerinin kullanımı için 3,85 milyar sterlinlik (yaklaşık 255…",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:12:33+00:00"
+  },
+  {
+   "title": "ABD, bazı kritik kuantum ve yarı iletken teknolojilerine ihracat lisansı zorunluluğu getirecek",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abd-bazi-kritik-kuantum-ve-yari-iletken-teknolojilerine-ihracat-lisansi-zorunlulugu-getirecek/4156367",
+   "summary": "ABD yönetimi, ulusal güvenlik açısından kritik öneme sahip belirli kuantum ve yarı iletken malzeme, yazılım ve teknolojilerin ihracatına dünya genelinde lisans zorunluluğu getirmeye hazırlanıyor.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:10:54+00:00"
+  },
+  {
+   "title": "Türkiye'den Somali'de meydana gelen helikopter kazasında hayatını kaybedenler için taziye mesajı",
+   "link": "https://www.aa.com.tr/tr/gundem/turkiyeden-somalide-meydana-gelen-helikopter-kazasinda-hayatini-kaybedenler-icin-taziye-mesaji/4156365",
+   "summary": "Dışişleri Bakanlığı, Somali'de orduya ait helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:09:49+00:00"
+  },
+  {
+   "title": "Suudi Arabistan'ın başkenti Riyad'da erken uyarı sistemi devreye girdi",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-girdi/4156364",
+   "summary": "Yemen'deki İran destekli Husilerin daha önce de hedef aldığı Suudi Arabistan'ın başkenti Riyad'da, saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:09:44+00:00"
+  },
+  {
+   "title": "Soykırımcı İsrail okul bahçesini vurdu",
+   "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-okul-bahcesini-vurdu-966295.html",
+   "summary": "Katil İsrail ordusu Gazze'de yerinden edilenlerin sığındığı okul bahçesindeki çadıra saldırı düzenledi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:07:00+00:00"
+  },
+  {
+   "title": "Türkiye'den Somali'ye başsağlığı mesajı",
+   "link": "https://www.trthaber.com/haber/gundem/turkiyeden-somaliye-bassagligi-mesaji-966294.html",
+   "summary": "Dışişleri Bakanlığı, Somali'de orduya ait helikopterin düşmesi sonucu hayatını kaybedenler için taziye mesajı yayımladı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T21:03:00+00:00"
+  },
+  {
+   "title": "İsrail ordusu ateşkese rağmen Lübnan'ın güneyine hava ve topçu saldırıları düzenledi",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-ateskese-ragmen-lubnanin-guneyine-hava-ve-topcu-saldirilari-duzenledi/4156345",
+   "summary": "İsrail ordusu, ateşkese ve çerçeve anlaşmasına rağmen Lübnan'ın güneyindeki beldelere hava ve topçu saldırıları gerçekleştirdi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:58:28+00:00"
+  },
+  {
+   "title": "24,8 milyon liralık dolandırıcılığa 5 ilde operasyon: 6 şüpheli tutuklandı",
+   "link": "https://www.trthaber.com/haber/turkiye/248-milyon-liralik-dolandiriciliga-5-ilde-operasyon-6-supheli-tutuklandi-966293.html",
+   "summary": "Kendilerini kolluk görevlisi olarak tanıtıp dolandırıcılık yapan şüphelilere yönelik 5 ilde jandarma tarafından düzenlenen eş zamanlı operasyonlarda gözaltına alınan 9 şüpheliden 6'sı tutuklandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:28:00+00:00"
+  },
+  {
+   "title": "İmamoğlu İnşaat'a yönelik soruşturmada Mevlüt İmamoğlu tutuklandı",
+   "link": "https://www.trthaber.com/haber/gundem/imamoglu-insaata-yonelik-sorusturmada-mevlut-imamoglu-tutuklandi-966292.html",
+   "summary": "İstanbul'da, İmamoğlu İnşaat tarafından ruhsata aykırı inşaat projeleri yapılarak haksız kazanç elde edildiği iddialarına ilişkin yürütülen soruşturma kapsamında Ekrem İmamoğlu'nun akrabası Mevlüt İmamoğlu tutuklandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:23:00+00:00"
+  },
+  {
+   "title": "ABD'de İslami merkeze silahlı saldırı",
+   "link": "https://www.trthaber.com/haber/dunya/abdde-islami-merkeze-silahli-saldiri-966291.html",
+   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi. Polis, saldırganın…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:17:00+00:00"
+  },
+  {
+   "title": "ABD'nin Milwaukee kentinde camiye düzenlenen silahlı saldırıda 1 kişi öldü, 1 kişi yaralandı",
+   "link": "https://www.aa.com.tr/tr/dunya/abdnin-milwaukee-kentinde-camiye-duzenlenen-silahli-saldirida-1-kisi-oldu-1-kisi-yaralandi/4156290",
+   "summary": "ABD'nin Wisconsin eyaletinin Milwaukee kentinde \"İslami Dava Merkezi\" adlı camiye düzenlenen silahlı saldırıda ilk belirlemelere göre 1 kişinin hayatını kaybettiği, 1 kişinin yaralandığı bildirildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:16:57+00:00"
+  },
+  {
+   "title": "Beşiktaş'tan Trossard ve Ndidi'nin sağlık durumuna ilişkin açıklama",
+   "link": "https://www.aa.com.tr/tr/spor/besiktastan-trossard-ve-ndidinin-saglik-durumuna-iliskin-aciklama/4156277",
+   "summary": "Beşiktaş Kulübü, Leandro Trossard'ın sol uyluk arka adalesinde, Wilfred Ndidi'nin ise sağ uyluk arka adalesinde gerilme ve ödem saptandığını açıkladı.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T20:05:22+00:00"
+  },
+  {
+   "title": "Sarıyer'de karaya oturan gemiden dökülen nohutlar sahili kapladı",
+   "link": "https://www.trthaber.com/haber/turkiye/sariyerde-karaya-oturan-gemiden-dokulen-nohutlar-sahili-kapladi-966290.html",
+   "summary": "Sarıyer'de fırtına nedeniyle karaya oturan kuru yük gemisinin ambarından denize dökülen nohutlar, dalgaların etkisiyle sahile yayıldı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:46:00+00:00"
+  },
+  {
+   "title": "Anthropic CEO'su Amodei'ye göre yapay zekanın tehditlerine dair endişeler gerçeğe dönüşüyor",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260",
+   "summary": "Anthropic'in üst yöneticisi (CEO) Dario Amodei, yaklaşık 10 yıl önce yapay zeka teknolojisine dair duyduğu endişelerin artık somutlaşmaya başladığını bildirdi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:45:13+00:00"
+  },
+  {
+   "title": "Ticaret Bakanı Bolat: Bu yıl 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-bakani-bolat-bu-yil-32-ilimiz-1-milyar-dolarin-uzerinde-ihracat-yapmistir/4156259",
+   "summary": "Ticaret Bakanı Ömer Bolat, \"Bu yılın ilk 11 ayı itibarıyla 53 ilimizin ihracatı artmıştır. 32 ilimiz 1 milyar doların üzerinde ihracat yapmıştır. 25 ilimizde de çift haneli ihracat artış rakamları elde edilmiştir.\" dedi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:44:47+00:00"
+  },
+  {
+   "title": "'Ortak Gelecekte Biriz' çalıştay serisinin Bursa buluşması yapıldı",
+   "link": "https://www.trthaber.com/haber/gundem/ortak-gelecekte-biriz-calistay-serisinin-bursa-bulusmasi-yapildi-966289.html",
+   "summary": "İletişim Başkanlığı tarafından \"Ortak Gelecekte Biriz\" Stratejik İletişim Kampanyası kapsamında sürdürülen çalıştay serisinin Bursa buluşması gerçekleştirildi. Çalıştayda Terörsüz Türkiye sürecinin siyasi, hukuki ve…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:31:00+00:00"
+  },
+  {
+   "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara tarafından kabul edildi",
+   "link": "https://www.aa.com.tr/tr/dunya/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-tarafindan-kabul-edildi/4156246",
+   "summary": "Türkiye Büyük Millet Meclisi (TBMM) Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şam’da, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:30:12+00:00"
+  },
+  {
+   "title": "Ukrayna'da üst düzey askeri yetkililere saldırı: 'Ulusal kahraman' hayatını kaybetti",
+   "link": "https://www.bbc.com/turkce/articles/cm1dv157lxlro?at_medium=RSS&at_campaign=rss",
+   "summary": "Ukraynalı askeri kaynaklar BBC'ye, Kiev merkezini sarsan ve çevredeki binalarda hasara yol açan bombalı araç saldırısında dört kişinin öldüğünü, bunların arasında bir tuğgeneral, bir albay ve bir binbaşının bulunduğunu…",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/202e/live/b02ffaf0-f596-11f1-a177-cdd300155b36.jpg",
+   "published": "2026-12-11T19:18:33+00:00"
+  },
+  {
+   "title": "İsrail'in Gazze'ye saldırılarında Ekim 2023'ten bu yana 1023 sporcu hayatını kaybetti",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-gazzeye-saldirilarinda-ekim-2023ten-bu-yana-1023-sporcu-hayatini-kaybetti/4156239",
+   "summary": "İsrail'in Gazze Şeridi'ne düzenlediği saldırıda Filistin Basketbol Milli Takımının eski oyuncusu Musa Halid Musa'nın hayatını kaybetmesiyle Ekim 2023'ten bu yana öldürülen Filistinli sporcuların sayısının 1023'e…",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:18:16+00:00"
+  },
+  {
+   "title": "TBMM Başkanı Kurtulmuş, Suriye Cumhurbaşkanı Şara ile görüştü",
+   "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-suriye-cumhurbaskani-sara-ile-gorustu-966288.html",
+   "summary": "Türkiye Büyük Millet Meclisi TBMM Başkanı Numan Kurtulmuş, resmi ziyaret dolayısıyla bulunduğu Şamda, Suriye Cumhurbaşkanı Ahmed Şara tarafından kabul edildi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T19:06:00+00:00"
+  },
+  {
+   "title": "Bartın'da maden ocağındaki göçükle ilgili bir şüpheli daha tutuklandı",
+   "link": "https://www.trthaber.com/haber/turkiye/bartinda-maden-ocagindaki-gocukle-ilgili-bir-supheli-daha-tutuklandi-966287.html",
+   "summary": "Bartın'ın Amasra ilçesinde 3 kişinin hayatını kaybettiği, 13 kişinin yaralandığı özel maden ocağındaki parlama ve göçükle ilgili dün tutuklanan 4 işletme sorumlusunun ardından bir işletme sorumlusu daha tutuklandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:58:00+00:00"
+  },
+  {
+   "title": "Zorlu: Hep birlikte Türk dünyası olduğumuzda aşamayacağımız hiçbir engel yoktur",
+   "link": "https://www.trthaber.com/haber/turk-dunyasi/zorlu-hep-birlikte-turk-dunyasi-oldugumuzda-asamayacagimiz-hicbir-engel-yoktur-966286.html",
+   "summary": "AK Parti Genel Başkan Yardımcısı ve Türk Devletleri ile İlişkiler Başkanı Prof. Dr. Kürşad Zorlu, \"Bir olduğumuzda, iri olduğumuzda, diri olduğumuzda, kardeş olduğumuzda ve hep birlikte Türk dünyası olduğumuzda…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:45:00+00:00"
+  },
+  {
+   "title": "İngiltere, Falkland petrol gerilimi nedeniyle Arjantin'e karşı misilleme planı hazırlıyor",
+   "link": "https://www.aa.com.tr/tr/dunya/ingiltere-falkland-petrol-gerilimi-nedeniyle-arjantine-karsi-misilleme-plani-hazirliyor/4156219",
+   "summary": "İngiltere, Falkland (Malvinas) Adaları açıklarında petrol arama faaliyetlerine katılacak şirketlere yönelik ceza tehdidinde bulunan Arjantin'e karşı misilleme planları hazırlıyor.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:40:22+00:00"
+  },
+  {
+   "title": "Somali Meclis Başkanı Nur, Cumhurbaşkanı Erdoğan'a 1916 tarihli Himaye Anlaşması'nı sundu",
+   "link": "https://www.aa.com.tr/tr/dunya/somali-meclis-baskani-nur-cumhurbaskani-erdogana-1916-tarihli-himaye-anlasmasini-sundu/4156218",
+   "summary": "Somali Federal Parlamentosu Halk Meclisi Başkanı Nur, Cumhurbaşkanı Recep Tayyip Erdoğan'a Osmanlı Devleti ile Somali'deki Derviş Hareketi arasında 5 Kasım 1916'da imzalanan Himaye Anlaşması'nın bir suretini takdim etti.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T18:39:20+00:00"
+  },
+  {
+   "title": "Filistin asıllı milletvekili Tıybi, Netanyahu'yu İsrail vatandaşı Filistinlilerin devirdiğini vurguladı",
+   "link": "https://www.aa.com.tr/tr/dunya/filistin-asilli-milletvekili-tiybi-netanyahuyu-israil-vatandasi-filistinlilerin-devirdigini-vurguladi/4156205",
+   "summary": "İsrail vatandaşı Filistinlileri temsil eden Ortak Liste Milletvekili Ahmed Tıybi, dört yıllık aşırı sağcı Binyamin Netanyahu hükümetinin, İsrail vatandaşı Filistinlilerin oyları sayesinde sona erdiğini söyledi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:30:48+00:00"
+  },
+  {
+   "title": "Beşiktaş, Dubai Basketbol'a 103-82 mağlup oldu",
+   "link": "https://www.aa.com.tr/tr/spor/besiktas-dubai-basketbola-103-82-maglup-oldu/4156201",
+   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Beşiktaş, deplasmanda Birleşik Arap Emirlikleri temsilcisi Dubai Basketbol'a 103-82 mağlup oldu.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T18:24:25+00:00"
+  },
+  {
+   "title": "MİT Başkanı Kalın: Kuralların, kurumların ve normların aşındığı bir evrendeyiz",
+   "link": "https://www.trthaber.com/haber/gundem/mit-baskani-kalin-kurallarin-kurumlarin-ve-normlarin-asindigi-bir-evrendeyiz-966285.html",
+   "summary": "Milli İstihbarat Teşkilatı MİT Başkanı İbrahim Kalın, \"Aktörlerin güvenlik ve istikrar ihtiyaçları ile mevcut uluslararası kurumların bu ihtiyaçlara cevap verme kapasitesi arasındaki mesafe her geçen gün açılıyor.…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:15:00+00:00"
+  },
+  {
+   "title": "Lübnan'da Hizbullah destekçilerinin hükümet karşıtı gösterileri 11. gününde de sürdü",
+   "link": "https://www.aa.com.tr/tr/dunya/lubnanda-hizbullah-destekcilerinin-hukumet-karsiti-gosterileri-11-gununde-de-surdu/4156192",
+   "summary": "Lübnan'da hükümetin, Dahr el-Baydar bölgesinde ele geçirilen Hizbullah'a ait patlayıcılara ilişkin dosyanın Adalet Konseyine sevk edilmesi kararını protesto eden Hizbullah destekçileri, gösterilerini 11. gününde de…",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:08:14+00:00"
+  },
+  {
+   "title": "Amed Sportif Faaliyetler, Arca Çorum FK'yi 4-0 yendi",
+   "link": "https://www.aa.com.tr/tr/spor/amed-sportif-faaliyetler-arca-corum-fkyi-4-0-yendi/4156191",
+   "summary": "Trendyol Süper Lig'de 15. haftanın açılış maçında Amed Sportif Faaliyetler, deplasmanda Arca Çorum FK'yi 4-0 yendi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T18:07:45+00:00"
+  },
+  {
+   "title": "\"Türkiye'de Yılın Otomobili\" yarışması 2027'de yeni formatıyla düzenlenecek",
+   "link": "https://www.aa.com.tr/tr/ekonomi/turkiyede-yilin-otomobili-yarismasi-2027de-yeni-formatiyla-duzenlenecek/4156190",
+   "summary": "Otomotiv Gazetecileri Derneği (OGD) tarafından düzenlenen \"Türkiye'de Yılın Otomobili\" yarışması gelecek yıl nisan ayında yeni formatı ve takvimiyle yapılacak.",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T18:06:39+00:00"
+  },
+  {
+   "title": "Katar, 2027'de 19,7 milyar riyal (yaklaşık 6 milyar dolar) bütçe açığı öngörüyor",
+   "link": "https://www.aa.com.tr/tr/dunya/katar-2027de-19-7-milyar-riyal-yaklasik-6-milyar-dolar-butce-acigi-ongoruyor/4156186",
+   "summary": "Katar'ın petrol ve doğal gaz gelirlerinin 2027'de bir önceki yılın bütçe tahminine göre yüzde 7,1 azalarak 144 milyar riyale (yaklaşık 39 milyar dolar) gerilemesi bekleniyor.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:59:55+00:00"
+  },
+  {
+   "title": "Muğla'da rüşvet ve resmi belgede sahtecilik operasyonu: 8 şüpheli tutuklandı",
+   "link": "https://www.trthaber.com/haber/turkiye/muglada-rusvet-ve-resmi-belgede-sahtecilik-operasyonu-8-supheli-tutuklandi-966284.html",
+   "summary": "Muğla'nın Milas ilçesinde düzenlenen rüşvet ve resmi belgede sahtecilik operasyonunda adliyeye sevk edilen 2'si kamu görevlisi 17 şüpheliden 8'i tutuklandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:59:00+00:00"
+  },
+  {
+   "title": "Başbakanlık koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?",
+   "link": "https://www.bbc.com/turkce/articles/c6dx171p42qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "BBC'nin baş uluslararası muhabiri Lyse Doucet yazdı: Aradan 30 yıl geçmesine rağmen, \"Pes etmeyiz, savaşırız\" sloganı hâlâ Netanyahu'nun siyasi ruhunu tanımlıyor.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+   "published": "2026-12-11T17:50:51+00:00"
+  },
+  {
+   "title": "Yurt dışında görevlendirilecek öğretmen ve okutmanlar için başvuru süreci başlıyor",
+   "link": "https://www.trthaber.com/haber/egitim/yurt-disinda-gorevlendirilecek-ogretmen-ve-okutmanlar-icin-basvuru-sureci-basliyor-966283.html",
+   "summary": "Milli Eğitim Bakanlığınca MEB yurt dışında görevlendirilecek öğretmen ve okutmanları seçme sınavının başvuru kılavuzu yayımlandı. MEB tarafından 2027'de yurt dışında görevlendirilecek öğretmen ve okutmanları seçme…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:49:00+00:00"
+  },
+  {
+   "title": "Bill Gates'ten 2027'de siber saldırı uyarısı",
+   "link": "https://www.trthaber.com/haber/dunya/bill-gatesten-2027de-siber-saldiri-uyarisi-966282.html",
+   "summary": "Microsoft'un kurucu ortağı Bill Gates, \"yapay zekanın küresel ölçekte giderek yaygınlaşmasıyla 2027'de siber saldırıların her hafta yaşanacağını\" belirtti.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:49:00+00:00"
+  },
+  {
+   "title": "Karakeçili Belediye Başkanı Hüseyin Özçelik görevine iade edildi",
+   "link": "https://www.trthaber.com/haber/gundem/karakecili-belediye-baskani-huseyin-ozcelik-gorevine-iade-edildi-966281.html",
+   "summary": "İçişleri Bakanlığı, geçici tedbirle görevinden uzaklaştırılan Kırıkkale'nin Karakeçili Belediye Başkanı Hüseyin Özçelik'in görevine iade edildiğini bildirdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:29:00+00:00"
+  },
+  {
+   "title": "BM Güvenlik Konseyi, Sudana yönelik yaptırımları 2 ay uzattı",
+   "link": "https://www.trthaber.com/haber/dunya/bm-guvenlik-konseyi-sudana-yonelik-yaptirimlari-2-ay-uzatti-966280.html",
+   "summary": "Birleşmiş Milletler Güvenlik Konseyi BMGK, Sudana yönelik yaptırımları ve silah ambargosunu içeren yaptırım süresini 12 Şubat 2027ye kadar 2 ay uzattı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:26:00+00:00"
+  },
+  {
+   "title": "ABD Başkanı Trump, Rusya ile Ukrayna arasında yılbaşı dolayısıyla \"geçici ateşkes\" olacağını açıkladı",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-baskani-trump-rusya-ile-ukrayna-arasinda-yilbasi-dolayisiyla-gecici-ateskes-olacagini-acikladi/4156155",
+   "summary": "ABD Başkanı Donald Trump, Rusya Devlet Başkanı Vladimir Putin'in, 31 Aralık-2 Ocak ve 6-8 Ocak 2027 tarihlerinde \"yılbaşı dolayısıyla\" geçici ateşkes yapılmasını kabul ettiğini bildirdi.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T17:22:12+00:00"
+  },
+  {
+   "title": "Trump: Putin, yılbaşı için geçici ateşkesi kabul etti",
+   "link": "https://www.trthaber.com/haber/dunya/trump-putin-yilbasi-icin-gecici-ateskesi-kabul-etti-966278.html",
+   "summary": "ABD Başkanı Trump, Rusya Devlet Başkanı Putin'in 31 Aralık2 Ocak ve 68 Ocak tarihlerinde \"yılbaşı dolayısıyla\" geçici ateşkes yapılmasını kabul ettiğini açıkladı",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:21:00+00:00"
+  },
+  {
+   "title": "İletişim Başkanı Duran: Türkçe odaklı büyük dil modelimiz Bilge hayırlı olsun",
+   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkce-odakli-buyuk-dil-modelimiz-bilge-hayirli-olsun-966279.html",
+   "summary": "İletişim Başkanı Burhanettin Duran, \"Türkçe odaklı büyük dil modelimiz Bilge, ülkemize ve milletimize hayırlı olsun. Bilge, Türkçemizin anlam zenginliğini ve kültürel birikimimizi yapay zeka teknolojilerine taşıması…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:14:00+00:00"
+  },
+  {
+   "title": "İsrail'in yeni Dışişleri Bakanı Yair Lapid, yoğun diplomasi trafiğini sürdürüyor",
+   "link": "https://www.aa.com.tr/tr/dunya/israilin-yeni-disisleri-bakani-yair-lapid-yogun-diplomasi-trafigini-surduruyor/4156134",
+   "summary": "Görevi Gideon Saar'dan devralan yeni İsrail Dışişleri Bakanı Yair Lapid, yoğun diplomasi trafiğini sürdürüyor.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T17:04:40+00:00"
+  },
+  {
+   "title": "FETÖ üyeliğinden hükümlü eski Danıştay Genel Sekreteri Hasan Demir yakalandı",
+   "link": "https://www.trthaber.com/haber/gundem/feto-uyeliginden-hukumlu-eski-danistay-genel-sekreteri-hasan-demir-yakalandi-966277.html",
+   "summary": "Fetullahçı Terör Örgütüne FETÖ üye olmak suçundan hakkında 7 yıl 6 ay kesinleşmiş hapis cezası bulunan ihraç Danıştay Genel Sekreteri Hasan Demir isimli şahıs, Antalyada yakalandı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T17:03:00+00:00"
+  },
+  {
+   "title": "Eisenkot hükümetinin ilk gününde İsrail ordusunun Gazze'ye saldırılarında 10 Filistinli hayatını kaybetti",
+   "link": "https://www.aa.com.tr/tr/dunya/eisenkot-hukumetinin-ilk-gununde-israil-ordusunun-gazzeye-saldirilarinda-10-filistinli-hayatini-kaybetti/4156130",
+   "summary": "İsrail'de yeni hükümetin kurulduğu ilk günde Gazze Şeridi'ne düzenlenen saldırılarda 1'i kız çocuğu, 2'si yeni evli çift olmak üzere 10 kişinin hayatını kaybettiği, en az 13 kişinin yaralandığı belirtildi.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T16:54:54+00:00"
+  },
+  {
+   "title": "ABD Savunma Bakanlığı UFO'lar hakkında yeni belgeler yayımladı",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-savunma-bakanligi-ufolar-hakkinda-yeni-belgeler-yayimladi/4156114",
+   "summary": "ABD Savunma Bakanlığı (Pentagon), \"Tanımlanamayan Uçan Cisim (UFO)\" ve \"Tanımlanamayan Hava Fenomeni (UAP)\" ile ilgili yeni belge ve ses dosyalarını içeren 9. grup belgeleri kamuoyuyla paylaştı.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T16:35:59+00:00"
+  },
+  {
+   "title": "Polonya, alkol reklamlarını ve gece satışını yasaklıyor",
+   "link": "https://www.trthaber.com/haber/dunya/polonya-alkol-reklamlarini-ve-gece-satisini-yasakliyor-966276.html",
+   "summary": "Polonya Cumhurbaşkanı Karol Nawrocki, ülke genelinde alkol reklamlarına ve gece satışının yapılmasına kısıtlama getiren düzenlemeyi imzaladı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T16:27:00+00:00"
+  },
+  {
+   "title": "Deniz Kuvvetleri Komutanı Oramiral Tatlıoğlu'na Brezilya'dan liyakat nişanı",
+   "link": "https://www.trthaber.com/haber/gundem/deniz-kuvvetleri-komutani-oramiral-tatliogluna-brezilyadan-liyakat-nisani-966275.html",
+   "summary": "Milli Savunma Bakanlığı MSB, Deniz Kuvvetleri Komutanı Oramiral Ercüment Tatlıoğlu'na Brezilya tarafından \"Deniz Kuvvetleri Liyakat Nişanı\" tevcih edildiğini açıkladı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T16:24:00+00:00"
+  },
+  {
+   "title": "AB ülkeleri Rusya'ya yönelik 22'nci yaptırım paketinde anlaştı",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-ulkeleri-rusyaya-yonelik-22nci-yaptirim-paketinde-anlasti/4156101",
+   "summary": "AB Komisyonu Başkanı Von der Leyen, Rusya'ya yönelik 22'nci yaptırım paketi konusunda üye ülkelerin büyükelçiler düzeyinde anlaşmaya vardığını ve bu ülkeye uygulanan tüm ekonomik yaptırımların süresinin 36 ay…",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T16:23:39+00:00"
+  },
+  {
+   "title": "BM: Milyonlarca mülteci soğukla mücadele ediyor",
+   "link": "https://www.trthaber.com/haber/dunya/bm-milyonlarca-multeci-sogukla-mucadele-ediyor-966274.html",
+   "summary": "BMMYK barınma uzmanı Yewubdar Mekasha Tesfaye, milyonlarca mülteci ve yerinden edilmiş kişinin derme çatma barınaklarında dondurucu soğuklarla mücadele ettiğini bildirdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T16:19:00+00:00"
+  },
+  {
+   "title": "TBMM Başkanı Kurtulmuş, Şam'daki tarihi ve kültürel mekanları ziyaret etti",
+   "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-samdaki-tarihi-ve-kulturel-mekanlari-ziyaret-etti-966273.html",
+   "summary": "Türkiye Büyük Millet Meclisi TBMM Başkanı Numan Kurtulmuş, Suriye Halk Meclisi Başkanı Abdülhamid Avvak ve beraberlerindeki heyetle başkent Şam'daki tarihi ve kültürel mekanları ziyaret etti.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T16:18:00+00:00"
+  },
+  {
+   "title": "BM: Milyonlarca mülteci ve yerinden edilmiş kişi, barınaklarında dondurucu soğuklarla karşı karşıya",
+   "link": "https://www.aa.com.tr/tr/dunya/bm-milyonlarca-multeci-ve-yerinden-edilmis-kisi-barinaklarinda-dondurucu-soguklarla-karsi-karsiya/4156091",
+   "summary": "Birleşmiş Milletler Mülteciler Yüksek Komiserliği (BMMYK) bünyesinde \"barınma uzmanı\" olarak görev yapan Yewubdar Mekasha Tesfaye, dünya genelinde milyonlarca kişinin, barınak ve çadırlarda dondurucu kış soğuklarıyla…",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T16:13:57+00:00"
+  },
+  {
+   "title": "İsrail Başbakanı Gadi Eisenkot, Trump ile görüştüğünü ve en kısa zamanda bir araya geleceklerini açıkladı",
+   "link": "https://www.aa.com.tr/tr/dunya/israil-basbakani-gadi-eisenkot-trump-ile-gorustugunu-ve-en-kisa-zamanda-bir-araya-geleceklerini-acikladi/4156066",
+   "summary": "İsrail Başbakanı Gadi Eisenkot, dün akşam ABD Başkanı Donald Trump ile görüştüğünü ve en kısa zamanda bir araya gelmeye karar verdiklerini açıkladı.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T15:40:10+00:00"
+  },
+  {
+   "title": "Bu hafta yatırım araçlarının performansı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bu-hafta-yatirim-araclarinin-performansi/4156065",
+   "summary": "Borsa İstanbul'da işlem gören hisse senetleri haftalık bazda yüzde 1,34, avro/TL yüzde 0,04, altının gram fiyatı yüzde 0,16 değer kaybederken dolar/TL yüzde 0,42 değer kazandı.",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T15:39:39+00:00"
+  },
+  {
+   "title": "Numan Kurtulmuş: Türkiye olarak başından itibaren Suriye halkına büyük destek verdik",
+   "link": "https://www.trthaber.com/haber/gundem/numan-kurtulmus-turkiye-olarak-basindan-itibaren-suriye-halkina-buyuk-destek-verdik-966272.html",
+   "summary": "TBMM Başkanı Numan Kurtulmuş, \"Türkiye olarak başından itibaren Suriye'ye, Suriye halkına büyük bir destek verdik. Bundan sonra da kıyamete kadar Türk halkı Suriye halkının yanında olacak ve Suriye'nin elde ettiği bu…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T15:30:00+00:00"
+  },
+  {
+   "title": "Borsa günü düşüşle tamamladı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4156052",
+   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,59 değer kaybederek 10.775,95 puandan tamamladı.",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T15:26:22+00:00"
+  },
+  {
+   "title": "Bakan Yumaklı, 922 milyon lira tarımsal destek ödemesinin bugün yapılacağını bildirdi",
+   "link": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050",
+   "summary": "Tarım ve Orman Bakanı Yumaklı, 922 milyon liralık tarımsal destek ödemesinin bugün yapılacağını belirtti.",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T15:23:21+00:00"
+  },
+  {
+   "title": "Tarımsal destek ödemesi bugün yapılacak",
+   "link": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemesi-bugun-yapilacak-966271.html",
+   "summary": "Tarım ve Orman Bakanı İbrahim Yumaklı, 922 milyon liralık tarımsal destek ödemesinin bugün yapılacağını belirtti.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T15:23:00+00:00"
+  },
+  {
+   "title": "Cumhurbaşkanı Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı ile görüştü",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-somali-federal-parlamentosu-halk-meclisi-baskani-ile-gorustu-966270.html",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Somali Federal Parlamentosu Halk Meclisi Başkanı Abdülkadir Muhammed Nur'u kabul etti.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T15:18:00+00:00"
+  },
+  {
+   "title": "Rusya, Ukrayna'da belediye otobüsünü İHA ile vurdu: 20 ölü",
+   "link": "https://www.trthaber.com/haber/dunya/rusya-ukraynada-belediye-otobusunu-iha-ile-vurdu-20-olu-966269.html",
+   "summary": "Ukrayna'nın Zaporijya Bölgesi Askeri İdaresi Başkanı Mihail Semikin, Rus ordusunun Zaporijya kentinde bir toplu taşıma aracına insansız hava aracıyla İHA düzenlediği saldırıda 20 kişinin yaşamını yitirdiğini, 16 kişinin…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T15:15:00+00:00"
+  },
+  {
+   "title": "Premier Lig'de Manchester City-Chelsea maçına doğru",
+   "link": "https://www.aa.com.tr/tr/spor/premier-ligde-manchester-city-chelsea-macina-dogru/4156037",
+   "summary": "Chelsea Teknik Direktörü Alonso, \"Her alanda çok eksiksiz bir performans ortaya koymamız gerekiyor.\" dedi.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T15:13:36+00:00"
+  },
+  {
+   "title": "İçişleri Bakanlığının sözleşmeli personel alımı için başvuru süresi uzatıldı",
+   "link": "https://www.trthaber.com/haber/ekonomi/icisleri-bakanliginin-sozlesmeli-personel-alimi-icin-basvuru-suresi-uzatildi-966268.html",
+   "summary": "İçişleri Bakanlığının merkez ve taşra teşkilatında görevlendirilmek üzere alacağı 1170 sözleşmeli personel için başvuru süresi 18 Aralık saat 16.00'ya kadar uzatıldı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T15:00:00+00:00"
+  },
+  {
+   "title": "İranlı kadınlar, motosiklet ehliyeti alabilecek olmanın mutluluğunu yaşıyor",
+   "link": "https://www.aa.com.tr/tr/dunya/iranli-kadinlar-motosiklet-ehliyeti-alabilecek-olmanin-mutlulugunu-yasiyor/4156013",
+   "summary": "İran'da kadınlara motosiklet ehliyeti verilmesine yönelik karar kadınlar tarafından memnuniyetle karşılanırken, uygulamanın başlaması öncesinde motosiklet piyasasında da hareketlilik yaşanıyor.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T14:48:14+00:00"
+  },
+  {
+   "title": "DTÖ: Küresel mal ticareti yılın son çeyreği boyunca dayanıklılığını koruyacak",
+   "link": "https://www.aa.com.tr/tr/ekonomi/dto-kuresel-mal-ticareti-yilin-son-ceyregi-boyunca-dayanikliligini-koruyacak/4155992",
+   "summary": "Dünya Ticaret Örgütü (DTÖ), küresel mal ticaretinin yılın dördüncü çeyreği boyunca dayanıklılığını korumasını beklediğini ve yapay zekayla bağlantılı yatırımların ticareti desteklediğini bildirdi.",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T14:33:55+00:00"
+  },
+  {
+   "title": "Pezeşkiyandan Trump ve Bessente elektrik kesintileri üzerinden tepki",
+   "link": "https://www.trthaber.com/haber/dunya/pezeskiyandan-trump-ve-bessente-elektrik-kesintileri-uzerinden-tepki-966266.html",
+   "summary": "ran Cumhurbaşkanı Mesud Pezeşkiyan, ülkedeki elektrik kesintileri üzerinden ABD Başkanı Donald Trump ve Hazine Bakanı Scott Bessente tepki göstererek, kesintilerden kendisinin sorumlu tutulabileceğini ancak halkı…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T14:30:00+00:00"
+  },
+  {
+   "title": "Anthropic, yapay zeka riskini düşük tutmasına rağmen ağustostan bu yana arttığını açıkladı",
+   "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-riskini-dusuk-tutmasina-ragmen-agustostan-bu-yana-arttigini-acikladi-966267.html",
+   "summary": "ABD'li yapay zeka şirketi Anthropic, yapay zeka uyumsuzluğundan kaynaklanan felaket riskinin halen \"düşük\" seviyede olduğunu ancak ağustostan bu yana arttığını bildirdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T14:28:00+00:00"
+  },
+  {
+   "title": "İngiltere Deniz Ticareti Operasyonları: Hürmüz Boğazı'ndaki deniz trafiği savaş öncesine göre yüzde 80 azaldı",
+   "link": "https://www.trthaber.com/haber/dunya/ingiltere-deniz-ticareti-operasyonlari-hurmuz-bogazindaki-deniz-trafigi-savas-oncesine-gore-yuzde-80-azaldi-966265.html",
+   "summary": "İngiltere Deniz Ticareti Operasyonları Kurumu UKMTO, Hürmüz Boğazı'ndaki deniz trafiğinin savaş öncesi seviyelere kıyasla yaklaşık yüzde 80 azaldığını bildirdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T14:26:00+00:00"
+  },
+  {
+   "title": "Yunanistan’da muhalefetten dinleme skandalı nedeniyle Başbakan Miçotakis’e istifa çağrısı",
+   "link": "https://www.aa.com.tr/tr/dunya/yunanistan-da-muhalefetten-dinleme-skandali-nedeniyle-basbakan-micotakis-e-istifa-cagrisi/4155975",
+   "summary": "Yunanistan’da telefon dinleme skandalına ilişkin davada \"Predator\" adlı casus yazılımın Yunan istihbaratı tarafından satın alındığının ve kullanıldığının ileri sürülmesinin ardından muhalefet, Başbakan Kiryakos…",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T14:23:35+00:00"
+  },
+  {
+   "title": "İran Cumhurbaşkanı Pezeşkiyan’dan Trump ve Bessent’e elektrik kesintileri üzerinden tepki",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-cumhurbaskani-pezeskiyan-dan-trump-ve-bessent-e-elektrik-kesintileri-uzerinden-tepki/4155957",
+   "summary": "İran Cumhurbaşkanı Mesud Pezeşkiyan, elektrik kesintileri üzerinden Trump ve Bessent’e tepki göstererek, kesintilerden kendisinin sorumlu tutulabileceğini ancak halkı karanlıkta bırakmakla övünmenin ABD yönetiminin…",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T14:13:32+00:00"
+  },
+  {
+   "title": "İran, ABD’ye ait bir REMUS 600 insansız deniz aracını ele geçirdiğini duyurdu",
+   "link": "https://www.aa.com.tr/tr/dunya/iran-abd-ye-ait-bir-remus-600-insansiz-deniz-aracini-ele-gecirdigini-duyurdu/4155934",
+   "summary": "İran basını, Devrim Muhafızları Ordusunun Hürmüz Boğazı’nda ABD’ye ait bir REMUS 600 insansız deniz aracını ele geçirdiğini duyurdu.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T14:00:13+00:00"
+  },
+  {
+   "title": "AB dışişleri bakanları İsrail'deki yeni hükümete yönelik tutumu görüşecek",
+   "link": "https://www.aa.com.tr/tr/dunya/ab-disisleri-bakanlari-israildeki-yeni-hukumete-yonelik-tutumu-gorusecek/4155923",
+   "summary": "Avrupa Birliği (AB) Dış İlişkiler ve Güvenlik Politikası Yüksek Temsilcisi Kaja Kallas, AB dışişleri bakanlarının 14 Aralık'ta İsrail'deki yeni hükümete yönelik Birliğin tutumunu ve beklentilerini ele alacağını bildirdi.",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T13:54:55+00:00"
+  },
+  {
+   "title": "Gaziantep FK'li Abena takımın gol sorununa dikkati çekti",
+   "link": "https://www.aa.com.tr/tr/spor/gaziantep-fkli-abena-takimin-gol-sorununa-dikkati-cekti/4155911",
+   "summary": "Myenty Abena, \"Pozisyon üretmede, ikili mücadelede birçok istatistiklerde ilk beşteyiz ama bizim için şu an için eksik olan sadece gol atmak.\" dedi.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T13:49:46+00:00"
+  },
+  {
+   "title": "TÜBİTAK'ın geliştirdiği 'Bilge' yapay zeka modeli ile ilgili neler biliniyor?",
+   "link": "https://www.bbc.com/turkce/articles/cmjwjgxwy3j6o?at_medium=RSS&at_campaign=rss",
+   "summary": "TÜBİTAK tarafından geliştirilen \"Bilge\" adlı büyük dil modeli 11 Aralık'ta kamuoyunun erişimine açıldı. Kurumlar ve kişiler ilk etapta beş farklı temel modeli ücretsiz olarak indirip kullanabilecek.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5558/live/c222f620-f561-11f1-87e6-5905f318c370.png",
+   "published": "2026-12-11T13:48:42+00:00"
+  },
+  {
+   "title": "Trabzonspor'dan Muhammed Salah'ın sağlık durumuna ilişkin açıklama",
+   "link": "https://www.aa.com.tr/tr/spor/trabzonspordan-muhammed-salahin-saglik-durumuna-iliskin-aciklama/4155907",
+   "summary": "Trabzonspor'dan Mısırlı yıldız oyuncu Muhammed Salah'ın sağlık durumuyla ilgili açıklama yapıldı.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T13:47:15+00:00"
+  },
+  {
+   "title": "Altın günü düşüşle tamamladı",
+   "link": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-tamamladi-966264.html",
+   "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 160 bin liraya geriledi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T13:46:00+00:00"
+  },
+  {
+   "title": "İranlılar Netanyahu'nun gidişinden mutlu olsa da ABD-İsrail'in ülkelerine yeniden saldırabileceğini düşünüyor",
+   "link": "https://www.aa.com.tr/tr/dunya/iranlilar-netanyahunun-gidisinden-mutlu-olsa-da-abd-israilin-ulkelerine-yeniden-saldirabilecegini-dusunuyor/4155901",
+   "summary": "İsrail'de Binyamin Netanyahu'nun seçimleri kaybetmesi Tahran'da olumlu karşılanırken, İranlılar, Gadi Eisenkot yönetiminde yeni hükümet kurulmasına rağmen Washington ve Tel Aviv'in İran'a yeni bir saldırı…",
+   "source": "AA",
+   "category": "Dünya",
+   "image": null,
+   "published": "2026-12-11T13:42:39+00:00"
+  },
+  {
+   "title": "Öğretmenlerin mazerete bağlı yer değiştirme başvuruları başlıyor",
+   "link": "https://www.trthaber.com/haber/gundem/ogretmenlerin-mazerete-bagli-yer-degistirme-basvurulari-basliyor-966263.html",
+   "summary": "Milli Eğitim Bakanlığınca, resmi eğitim kurumlarında görev yapan kadrolu öğretmenlerin 2027 yılı yarıyıl tatilinde il içinde ilçeler arasında ve iller arasında mazerete bağlı yer değiştirme işlemlerine ilişkin takvim…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T13:25:00+00:00"
+  },
+  {
+   "title": "MHK'nin aralık ayı hakem semineri tamamlandı",
+   "link": "https://www.aa.com.tr/tr/spor/mhknin-aralik-ayi-hakem-semineri-tamamlandi/4155842",
+   "summary": "Türkiye Futbol Federasyonu (TFF) Merkez Hakem Kurulunun (MHK) düzenlediği aralık ayı hakem semineri sona erdi.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T13:19:37+00:00"
+  },
+  {
+   "title": "PFDK'den 3 Süper Lig kulübüne para cezası",
+   "link": "https://www.aa.com.tr/tr/spor/pfdkden-3-super-lig-kulubune-para-cezasi/4155822",
+   "summary": "Türkiye Futbol Federasyonu (TFF) Profesyonel Futbol Disiplin Kurulu (PFDK), Trendyol Süper Lig'den 3 kulübe para cezası verdi.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T13:13:45+00:00"
+  },
+  {
+   "title": "Dünya liderleri ve ünlülerin pasaport bilgilerinin sızdırıldığı iddia ediliyor",
+   "link": "https://www.bbc.com/turkce/articles/ck8682x3e1zeo?at_medium=RSS&at_campaign=rss",
+   "summary": "ABD'li siber güvenlik araştırmacısı Eaton Zveare dünya liderlerine, kraliyet ailesi mensuplarına ve ünlü isimlere ait olduğunu söylediği pasaport görüntülerini ve vize başvurularını internette yayımladı.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1adc/live/a86e62d0-f563-11f1-9834-4106e3e29939.png",
+   "published": "2026-12-11T13:08:48+00:00"
+  },
+  {
+   "title": "60 saniyede ekonomide bugün (11 Aralık 2026)",
+   "link": "https://www.aa.com.tr/tr/ekonomi/60-saniyede-ekonomide-bugun-11-aralik-2026/4155814",
+   "summary": "Bir bakışta ekonomide günün gelişmeleri. Halkbank'ın katkılarıyla…",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T13:08:38+00:00"
+  },
+  {
+   "title": "UNRWA, Gazze'deki insan eliyle oluşturulan kış krizinin gelecek aylarda sürmesini bekliyor",
+   "link": "https://www.trthaber.com/haber/dunya/unrwa-gazzedeki-insan-eliyle-olusturulan-kis-krizinin-gelecek-aylarda-surmesini-bekliyor-966262.html",
+   "summary": "Birleşmiş Milletler Yakın Doğu'daki Filistinli Mültecilere Yardım ve Bayındırlık Ajansı UNRWA Gazze İlişkileri Direktörü Sean Jones, Gazze'de seller ve kış şartları nedeniyle yaşanan krizin \"insan yapımı\" olduğunu ve bu…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T13:06:00+00:00"
+  },
+  {
+   "title": "Anadolu Efes'in ABD'li basketbolcusu Malcolm, 4-6 hafta sahalardan uzak kalacak",
+   "link": "https://www.aa.com.tr/tr/spor/anadolu-efesin-abdli-basketbolcusu-malcolm-4-6-hafta-sahalardan-uzak-kalacak/4155789",
+   "summary": "Anadolu Efes'in ABD'li basketbolcusu Collin Malcolm, sağ arka uyluğundan yaşadığı sakatlık nedeniyle 4-6 hafta forma giyemeyecek.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T12:50:01+00:00"
+  },
+  {
+   "title": "Futbolcuların motor nöron hastalığına yakalanma riski 'iki kat daha fazla'",
+   "link": "https://www.bbc.com/turkce/articles/cw782yp4xr32o?at_medium=RSS&at_campaign=rss",
+   "summary": "Yeni bir araştırma, profesyonel futbolcuların yaşamları boyunca motor nöron hastalığına (ALS) yakalanma riskinin ortalama bir insana göre iki kat daha fazla olduğunu gösterdi.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c77a/live/f2c5fe10-f540-11f1-8195-9b194497d3ab.jpg",
+   "published": "2026-12-11T12:49:42+00:00"
+  },
+  {
+   "title": "Anket: Afrikalı gençlerin yüzde 60'ı çocuklara sosyal medya yasağını destekliyor",
+   "link": "https://www.trthaber.com/haber/dunya/anket-afrikali-genclerin-yuzde-60i-cocuklara-sosyal-medya-yasagini-destekliyor-966261.html",
+   "summary": "Afrika'nın 16 ülkesinde yapılan anket, gençlerin yüzde 60'ının 16 yaş ve altındaki çocuklara sosyal medya yasağı getirilmesini desteklediğini ortaya koydu.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T12:47:00+00:00"
+  },
+  {
+   "title": "TPAO, yurt dışında deneyim kazanan uzmanların birikimini projelerine taşıyor",
+   "link": "https://www.aa.com.tr/tr/ekonomi/tpao-yurt-disinda-deneyim-kazanan-uzmanlarin-birikimini-projelerine-tasiyor/4155779",
+   "summary": "Türkiye Petrolleri Anonim Ortaklığı (TPAO), enerjide dışa bağımlılığın azaltılması ve yerli üretimin artırılması hedefi doğrultusunda, yurt dışında deneyim kazanan akademisyen ve sektör uzmanlarının bilgi birikiminden…",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T12:44:19+00:00"
+  },
+  {
+   "title": "Rekabet Kurulu'ndan 3 küresel müzik yapımcısı hakkında soruşturma",
+   "link": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulundan-3-kuresel-muzik-yapimcisi-hakkinda-sorusturma-966260.html",
+   "summary": "Rekabet Kurulu, uluslararası düzeyde faaliyet gösteren müzik yapımcısı firmaları Universal, Sony Music ve Warner Music hakkında soruşturma başlatılmasına karar verdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T12:37:00+00:00"
+  },
+  {
+   "title": "Palantir CEO'su Karp, şirketin Ukrayna ve İsrail'e destek sağladığını söyledi",
+   "link": "https://www.trthaber.com/haber/dunya/palantir-ceosu-karp-sirketin-ukrayna-ve-israile-destek-sagladigini-soyledi-966259.html",
+   "summary": "ABD merkezli veri analizi ve yazılım şirketi Palantir'in Üst Yöneticisi CEO ve kurucu ortaklarından Alex Karp, şirketin Ukrayna ve İsrail'e destek sağladığını söyledi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T12:24:00+00:00"
+  },
+  {
+   "title": "AB ülkeleri sigaradan alınan asgari verginin iki katından fazla artırılmasında anlaştı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artirilmasinda-anlasti/4155731",
+   "summary": "Avrupa Birliği (AB) ülkeleri, sigaraya uygulanan asgari özel tüketim vergisinin iki katından fazla artırılması ve elektronik sigara gibi yeni nesil tütün ve nikotin ürünlerinin vergilendirilmesi konusunda anlaşmaya…",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T12:14:56+00:00"
+  },
+  {
+   "title": "Susurluk ve Gönen çaylarını kirleten 2 tesise 10,5 milyon lira ceza",
+   "link": "https://www.trthaber.com/haber/gundem/susurluk-ve-gonen-caylarini-kirleten-2-tesise-105-milyon-lira-ceza-966258.html",
+   "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığı ekiplerince, Balıkesir'de Susurluk ve Gönen çaylarında kirliliğe neden olan 2 süt işleme tesisine toplam 10 milyon 556 bin 874 lira idari para cezası uygulandı,…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T12:10:00+00:00"
+  },
+  {
+   "title": "Af Örgütü'nden Filistin topraklarını gasbeden İsrailliler için yeni İsrail hükümetine baskı çağrısı",
+   "link": "https://www.trthaber.com/haber/dunya/af-orgutunden-filistin-topraklarini-gasbeden-israilliler-icin-yeni-israil-hukumetine-baski-cagrisi-966256.html",
+   "summary": "Uluslararası Af Örgütü Amnesty International, Filistin topraklarını gasbeden İsraillilerin, devletin desteğini de alarak sürdürdüğü şiddet olayları ve onlara uygulanan dokunulmazlığın sona erdirilmesi için uluslararası…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:58:00+00:00"
+  },
+  {
+   "title": "2027 Avrupa Oyunları'nın tanıtım toplantısı yapıldı",
+   "link": "https://www.aa.com.tr/tr/spor/2027-avrupa-oyunlarinin-tanitim-toplantisi-yapildi/4155704",
+   "summary": "İstanbul 2027 Avrupa Oyunları Genel Koordinatörü Alpaslan Baki Ertekin, \"İstanbul'da yapılan başarılı bir organizasyon, Avrupa Oyunları markasını kuvvetlendirecektir.\" dedi.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T11:56:11+00:00"
+  },
+  {
+   "title": "Meteoroloji'den hafta sonu uyarısı: Batıda yağmur, doğuda kar etkili olacak",
+   "link": "https://www.trthaber.com/haber/turkiye/meteorolojiden-hafta-sonu-uyarisi-batida-yagmur-doguda-kar-etkili-olacak-966255.html",
+   "summary": "Meteoroloji'den yapılan son tahminlere göre hafta sonu yurdun büyük bölümünde yağışlı hava etkisini sürdürecek. Marmara, Kıyı Ege ve Akdeniz hattında kuvvetli sağanak beklenirken, 800900 metre rakım üzerindeki yerlerde…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:50:00+00:00"
+  },
+  {
+   "title": "Kasımpaşa, Süper Lig'de bugün deplasmanda Erzurumspor FK ile karşılaşacak",
+   "link": "https://www.aa.com.tr/tr/spor/kasimpasa-super-ligde-bugun-deplasmanda-erzurumspor-fk-ile-karsilasacak/4155692",
+   "summary": "Kasımpaşa, Trendyol Süper Lig'in 15. haftasında bugün Erzurumspor FK'ye konuk olacak.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T11:46:46+00:00"
+  },
+  {
+   "title": "Cumhurbaşkanı Erdoğan: Ortak bir gelecek inşa ediyoruz",
+   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-ortak-bir-gelecek-insa-ediyoruz-966254.html",
+   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, \"Türk devletleri teşkilatlarıyla iş birliğimizi daha kurumsal bir zemine oturttuk. Eğitimden kültüre, altyapıdan lojistiğe, savunmadan ticarete kadar pek çok alanda ilişkilerimizde…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:44:00+00:00"
+  },
+  {
+   "title": "Türk takımlarının Avrupa kupalarındaki geliri 96 milyon avroya ulaştı",
+   "link": "https://www.aa.com.tr/tr/spor/turk-takimlarinin-avrupa-kupalarindaki-geliri-96-milyon-avroya-ulasti/4155682",
+   "summary": "Galatasaray ve Fenerbahçe 38,5'er, Beşiktaş 10,8, Trabzonspor ise 7,7 milyon avro para ödülü alacak.",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T11:42:58+00:00"
+  },
+  {
+   "title": "Marmara, Kıyı Ege ve Batı Akdeniz için kuvvetli yağış uyarısı",
+   "link": "https://www.trthaber.com/haber/turkiye/marmara-kiyi-ege-ve-bati-akdeniz-icin-kuvvetli-yagis-uyarisi-966253.html",
+   "summary": "Meteoroloji Genel Müdürlüğü, Marmara, Kıyı Ege ve Batı Akdeniz için kuvvetli yağış uyarısında bulundu.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:42:00+00:00"
+  },
+  {
+   "title": "AB'den siber saldırıların gıda ve sağlık sektörlerinde oluşturduğu riske karşı uyarı",
+   "link": "https://www.aa.com.tr/tr/ekonomi/abden-siber-saldirilarin-gida-ve-saglik-sektorlerinde-olusturdugu-riske-karsi-uyari/4155680",
+   "summary": "Avrupa Birliği (AB) Komisyonu Başkan Yardımcısı Henna Virkkunen, soğutma sistemlerine yönelik siber saldırıların gıda ve tıbbi malzemelerin güvenli biçimde muhafaza edilmesi gibi temel hizmetleri aksatabileceği…",
+   "source": "AA",
+   "category": "Ekonomi",
+   "image": null,
+   "published": "2026-12-11T11:41:04+00:00"
+  },
+  {
+   "title": "Milli tekvandocular, Grand Slam Challenge Turnuvası'nı 5 madalyayla tamamladı",
+   "link": "https://www.aa.com.tr/tr/spor/milli-tekvandocular-grand-slam-challenge-turnuvasini-5-madalyayla-tamamladi/4155677",
+   "summary": "",
+   "source": "AA",
+   "category": "Spor",
+   "image": null,
+   "published": "2026-12-11T11:38:27+00:00"
+  },
+  {
+   "title": "Kış şartlarına karşı 10 maddelik tedbir planı devrede",
+   "link": "https://www.trthaber.com/haber/gundem/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-966252.html",
+   "summary": "İçişleri Bakanı Mustafa Çiftçi, vatandaşların can ve mal güvenliğini korumak ve olumsuz hava koşullarının hayatı aksatmasını önlemek amacıyla hazırlanan Kış Tedbirleri Genelgesi'nin 81 ile gönderildiğini açıkladı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:35:00+00:00"
+  },
+  {
+   "title": "Deniz Yavuzyılmaz'ın istifasının nedeni ne, Yeni Parti ne diyor?",
+   "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
+   "summary": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı. BBC Türkçe Yeni Partili yetkilerle istifanın arka planını konuştu.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b0c/live/6adfa3f0-f556-11f1-a3b0-edb0cfb0b68a.png",
+   "published": "2026-12-11T11:34:49+00:00"
+  },
+  {
+   "title": "Katil İsrail'in Gazze'deki katliamını anlatan NAZA belgeseli YouTube'da 5,5 milyondan fazla izlendi",
+   "link": "https://www.trthaber.com/haber/dunya/katil-israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-youtubeda-55-milyondan-fazla-izlendi-966250.html",
+   "summary": "Katil İsrail'in Gazze'deki sivil katliamını belgeleyen \"NAZA\" belgeseli, YouTube'a yüklendiği 7 Aralık'tan bu yana 5,5 milyondan fazla görüntülenme sayısına ulaştı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:28:00+00:00"
+  },
+  {
+   "title": "Suriye Halk Meclisi Başkanı Avvak: Türkiye halkıyla ve hükümetiyle hep yanımızda durdu",
+   "link": "https://www.trthaber.com/haber/dunya/suriye-halk-meclisi-baskani-avvak-turkiye-halkiyla-ve-hukumetiyle-hep-yanimizda-durdu-966251.html",
+   "summary": "Suriye Halk Meclisi Başkanı Abdülhamid Avvak, Türkiye'nin halkı ve hükümetiyle zor dönemlerinde Suriye halkının yanında durduğunu belirterek, ülkenin yeniden inşasında da Türkiye'nin yanlarında olacağına inandıklarını…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-11T11:15:00+00:00"
   },
   {
    "title": "NBA'de Alperen Şengün'ün \"triple-double\" yaptığı maçta Rockets, üst üste 7. kez kazandı",
    "link": "https://www.aa.com.tr/tr/spor/nbade-alperen-sengunun-triple-double-yaptigi-macta-rockets-ust-uste-7-kez-kazandi/4155643",
    "summary": "Amerikan Basketbol Ligi'nde (NBA) milli oyuncu Alperen Şengün'ün \"triple-double\" yaptığı maçta Houston Rockets, deplasmanda Los Angeles Clippers'ı 127-113 yenerek üst üste 7. kez kazandı.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Spor",
    "image": null,
    "published": "2026-12-11T10:53:24+00:00"
-  },
-  {
-   "title": "İstanbul merkezli yasa dışı bahis operasyonunda 18 şüpheli gözaltına alındı",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbul-merkezli-yasa-disi-bahis-operasyonunda-18-supheli-gozaltina-alindi/4155640",
-   "summary": "Adalet Bakanı Akın Gürlek, İstanbul Cumhuriyet Başsavcılığınca yürütülen yasa dışı bahis soruşturmasında 18 şüphelinin gözaltına alındığını bildirdi.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:52:30+00:00"
-  },
-  {
-   "title": "Japonya'da sosyal medyada ünlenen maymun Punch öldü",
-   "link": "https://www.aa.com.tr/tr/dunya/japonyada-sosyal-medyada-unlenen-maymun-punch-oldu/4155639",
-   "summary": "Japonya'da bir hayvanat bahçesinde orangutan şeklindeki pelüş oyuncağa sarıldığı görüntülerle sosyal medyada ilgi gören maymun Punch'un öldüğü açıklandı.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:51:54+00:00"
-  },
-  {
-   "title": "Kara yolları güvenliğine ilişkin usul ve esaslar belirlendi",
-   "link": "https://www.aa.com.tr/tr/gundem/kara-yollari-guvenligine-iliskin-usul-ve-esaslar-belirlendi/4155637",
-   "summary": "Kara yolu altyapı güvenlik yönetimi kapsamında, altyapı güvenliği etki değerlendirmeleri, güvenlik denetimleri ve değerlendirmeleri ile saha incelemelerine dair uygulamalara ilişkin usul ve esaslar düzenlendi.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:49:19+00:00"
-  },
-  {
-   "title": "Uluslararası Sıfır Atık ve Sürdürülebilirlik Yarışması'na başvuru süresi uzatıldı",
-   "link": "https://www.aa.com.tr/tr/gundem/uluslararasi-sifir-atik-ve-surdurulebilirlik-yarismasina-basvuru-suresi-uzatildi/4155635",
-   "summary": "Milli Eğitim Bakanlığı (MEB) ve Sıfır Atık Vakfı işbirliğiyle düzenlenen \"2027 Uluslararası Sıfır Atık ve Sürdürülebilirlik Yarışması\"na (SAS2027) başvuru süresi 15 Ocak 2027'ye kadar uzatıldı.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:48:40+00:00"
-  },
-  {
-   "title": "Yeni araç tescil plakası kalıpları yılbaşından itibaren kullanılmaya başlanacak",
-   "link": "https://www.aa.com.tr/tr/gundem/yeni-arac-tescil-plakasi-kaliplari-yilbasindan-itibaren-kullanilmaya-baslanacak/4155632",
-   "summary": "Yeni yılda Türkiye Şoförler ve Otomobilciler Federasyonunca üretilerek ülke genelinde tüm şoför odalarına dağıtımı yapılan yeni plaka kalıpları kullanılmaya başlanacak.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:46:40+00:00"
-  },
-  {
-   "title": "Asırlık cami zarif ahşap oymalarıyla ön plana çıkıyor",
-   "link": "https://www.aa.com.tr/tr/kultur/asirlik-cami-zarif-ahsap-oymalariyla-on-plana-cikiyor/4155630",
-   "summary": "Trabzon'un Of ilçesinde \"Korunması Gerekli Taşınmaz Kültür Varlığı\" tescilli Müderris Mahmut Sabri Efendi Camisi'nin kapı, tavan ve minberinde geleneksel ahşap işçiliğinin özgün örnekleri sergileniyor.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:46:06+00:00"
-  },
-  {
-   "title": "İklim kriziyle küresel mücadelede verilen sözler ile atılan adımlar arasındaki fark açılıyor",
-   "link": "https://www.aa.com.tr/tr/dunya/iklim-kriziyle-kuresel-mucadelede-verilen-sozler-ile-atilan-adimlar-arasindaki-fark-aciliyor/4155622",
-   "summary": "İklim krizine karşı küresel mücadelenin miladı kabul edilen Paris Anlaşması'nın kabul edilmesinin 11. yıl dönümünde, ülkelerin krizle mücadele taahhütleri ile uygulama adımları arasındaki makas açılıyor.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:42:04+00:00"
-  },
-  {
-   "title": "İstanbul'da sahte içki operasyonunda 1043 litre etil alkol ele geçirildi",
-   "link": "https://www.aa.com.tr/tr/gundem/istanbulda-sahte-icki-operasyonunda-1043-litre-etil-alkol-ele-gecirildi/4155621",
-   "summary": "İstanbul Pendik'te sahte içki üretimi yapılan bir adrese düzenlenen operasyonda 1043 litre etil alkol ele geçirildi, 2 şüpheli gözaltına alındı.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:40:24+00:00"
-  },
-  {
-   "title": "Rusya: Ukrayna'da bir haftada 11 gemiyi vurduk, 5 yerleşim birimini ele geçirdik",
-   "link": "https://www.trthaber.com/haber/dunya/rusya-ukraynada-bir-haftada-11-gemiyi-vurduk-5-yerlesim-birimini-ele-gecirdik-966247.html",
-   "summary": "Rusya Savunma Bakanlığı, bir haftada Ukrayna'da askeri amaçla kullanılan 11 geminin vurulduğunu, 5 yerleşim yerinin ele geçirildiğini bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:37:00+00:00"
-  },
-  {
-   "title": "Yereldeki başarılı kamu hizmetleri \"İyi Uygulama Örnekleri Havuzu\"nda toplanıyor",
-   "link": "https://www.aa.com.tr/tr/gundem/yereldeki-basarili-kamu-hizmetleri-iyi-uygulama-ornekleri-havuzunda-toplaniyor/4155613",
-   "summary": "İçişleri Bakanı Mustafa Çiftçi, yereldeki başarılı kamu hizmetlerinin \"İyi Uygulama Örnekleri Havuzu\"nda toplandığını belirterek, \"Kamu hizmetlerimizin etkinliğini, verimliliğini ve vatandaş memnuniyetini daha da…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:36:07+00:00"
-  },
-  {
-   "title": "İran: Hürmüz Boğazı'nda 2 tanker deniz mayınlarına çarparak alev aldı",
-   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-tanker-deniz-mayinlarina-carparak-alev-aldi-966245.html",
-   "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda seyreden 2 petrol tankerinin deniz mayınlarına çarparak alev aldığını bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:34:00+00:00"
-  },
-  {
-   "title": "İletişim Başkanı Duran: Bölgesel güvenlik mimarisinin taşıyıcı kolonlarından biri adalet olmalıdır",
-   "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-bolgesel-guvenlik-mimarisinin-tasiyici-kolonlarindan-biri-adalet-olmalidir-966246.html",
-   "summary": "İletişim Başkanı Burhanettin Duran, \"Kuracağımız yeni bölgesel güvenlik mimarisi, savunma sanayiini, istihbarat paylaşımını ve enerji koridorlarını ne kadar önemsiyorsa taşıyıcı kolonlarından biri de kuşkusuz adalet…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:33:00+00:00"
   },
   {
    "title": "Brent petrolün varili ağustostan bu yana en düşük seviyesine geriledi",
    "link": "https://www.aa.com.tr/tr/ekonomi/brent-petrolun-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi/4155607",
    "summary": "Brent petrolün şubat vadeli varil fiyatı, ABD Temsilciler Meclisinin İran savaşını sınırlandırmaya yönelik kararı ve İsrail'de hükümet değişiminin Orta Doğu'daki jeopolitik risk primini azaltmasıyla ağustostan bu yana…",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T10:32:26+00:00"
   },
   {
-   "title": "İspanya'da 292 kuruluş Filistin'e destek verdikleri için kendilerine artan baskıyı kınadı",
-   "link": "https://www.trthaber.com/haber/dunya/ispanyada-292-kurulus-filistine-destek-verdikleri-icin-kendilerine-artan-baskiyi-kinadi-966244.html",
-   "summary": "İspanya'da dernek, sendika ve siyasi partilerin aralarında olduğu 292 kuruluş, Filistin'e destek verdikleri için kendilerine yönelik artan baskıları kınayan ortak bir açıklama yaptı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:31:00+00:00"
-  },
-  {
-   "title": "FETÖ firarisi Cevheri Güven'e bilgi akışı sağladıkları iddiasıyla 9 şüpheli gözaltına alındı",
-   "link": "https://www.aa.com.tr/tr/gundem/feto-firarisi-cevheri-guvene-bilgi-akisi-sagladiklari-iddiasiyla-9-supheli-gozaltina-alindi/4155605",
-   "summary": "Ankara Cumhuriyet Başsavcılığı, FETÖ firarisi Cevheri Güven'e bilgi akışı sağladığı tespit edilen 9 zanlının gözaltına alındığını bildirdi.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:30:47+00:00"
-  },
-  {
-   "title": "İletişim Başkanı Duran: Çok katmanlı bir güvenlik mimarisi somut işbirliklerinin bir araya gelmesiyle de oluşabilir",
-   "link": "https://www.aa.com.tr/tr/gundem/iletisim-baskani-duran-cok-katmanli-bir-guvenlik-mimarisi-somut-isbirliklerinin-bir-araya-gelmesiyle-de-olusabilir/4155602",
-   "summary": "Cumhurbaşkanlığı İletişim Başkanı Burhanettin Duran, \"İhtiyacımız olan çok katmanlı bir güvenlik mimarisi, birbirini tamamlayan mekanizmaların, ortak düsturların ve somut işbirliklerinin bir araya gelmesiyle de…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:27:22+00:00"
-  },
-  {
-   "title": "Sinema tarihçisi ve yazarı Burçak Evren, Yeşilçam'dan dijital platformlara sinemanın değişimini anlattı",
-   "link": "https://www.aa.com.tr/tr/kultur/sinema-tarihcisi-ve-yazari-burcak-evren-yesilcamdan-dijital-platformlara-sinemanin-degisimini-anlatti/4155589",
-   "summary": "Burçak Evren, \"Eskiye duyulan özlemden, bir nostaljiden daha çok kökü olmayan bir şeylerin uzun ömürlü olmadığını söylüyorum ve mutlaka herhangi bir sanatla uğraşıldığı vakit onun tarihini bilmemiz gerektiğine…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:19:04+00:00"
-  },
-  {
-   "title": "Oyun şirketi kurucusu Strasser'dan, \"Özgür Filistin\" mesajı ve Xbox'ı boykot çağrısı",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/oyun-sirketi-kurucusu-strasserdan-ozgur-filistin-mesaji-ve-xboxi-boykot-cagrisi/4155588",
-   "summary": "\"The Game Awards\" ödüllerinde \"Big Walk\" oyunuyla ödül alan Avustralya merkezli House House video oyun şirketinin eş kurucusu Jake Strasser, \"Özgür Filistin\" mesajının ardından oyunculara oyun şirketi Xbox'ı boykot…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:18:47+00:00"
-  },
-  {
-   "title": "Singapur'da havalimanı şirketine yönelik siber saldırının ardından güvenliğin güçlendirilmesi talimatı",
-   "link": "https://www.aa.com.tr/tr/dunya/singapurda-havalimani-sirketine-yonelik-siber-saldirinin-ardindan-guvenligin-guclendirilmesi-talimati/4155580",
-   "summary": "Singapur Sivil Havacılık Otoritesi (CAAS), Changi Havalimanı'nı işleten Changi Airport Group (CAG) şirketine yönelik siber saldırıdan sonra havacılık sektöründeki tüm paydaşlara siber güvenlik önlemlerini…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:13:00+00:00"
-  },
-  {
    "title": "AB, kritik ilaç tedarikindeki sıkıntıları üretimi artırarak aşmayı hedefliyor",
-   "link": "https://www.aa.com.tr/tr/dunya/ab-kritik-ilac-tedarikindeki-sikintilari-uretimi-artirarak-asmayi-hedefliyor/4155578",
+   "link": "https://www.aa.com.tr/tr/ekonomi/ab-kritik-ilac-tedarikindeki-sikintilari-uretimi-artirarak-asmayi-hedefliyor/4155578",
    "summary": "Avrupa Birliği (AB), son yıllarda kritik ilaç tedarikinde yaşanan sıkıntıları gidermek amacıyla Birlik genelinde ilaç üretiminin artırılmasını ve tedarik zincirlerinin çeşitlendirilmesini öngören düzenlemeyi kabul etti.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T10:11:10+00:00"
-  },
-  {
-   "title": "Brüksel'in güvenlik bilançosunda silahlı saldırılar ve cinsel suçlardaki artış dikkati çekti",
-   "link": "https://www.aa.com.tr/tr/dunya/brukselin-guvenlik-bilancosunda-silahli-saldirilar-ve-cinsel-suclardaki-artis-dikkati-cekti/4155571",
-   "summary": "Belçika'nın başkenti Brüksel'de silahlı saldırılar ve cinsel suçlarda son yıllarda kaydedilen artışın yanı sıra siber suçların yaygınlığı ve aşırıcılıkla bağlantılı vakalardaki yükseliş, kentteki güvenlik sorunlarının…",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:04:50+00:00"
-  },
-  {
-   "title": "CENTCOM: ABD'nin Hürmüz'deki ablukası İranın 35 milyar dolarlık petrol gelirini engelledi",
-   "link": "https://www.trthaber.com/haber/dunya/centcom-abdnin-hurmuzdeki-ablukasi-iranin-35-milyar-dolarlik-petrol-gelirini-engelledi-966243.html",
-   "summary": "ABD Merkez Kuvvetler Komutanlığı CENTCOM, ABD'nin Hürmüz Boğazı'nda uyguladığı abluka nedeniyle İran'ın 35 milyar dolarlık petrol gelirini kaybettiğini bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T10:01:00+00:00"
-  },
-  {
-   "title": "ABD Temsilciler Meclisi, İran'a saldırıları engellemeyi amaçlayan karar tasarısını onayladı",
-   "link": "https://www.trthaber.com/haber/dunya/abd-temsilciler-meclisi-irana-saldirilari-engellemeyi-amaclayan-karar-tasarisini-onayladi-966241.html",
-   "summary": "ABD Temsilciler Meclisi, Başkan Donald Trump'ın Kongrenin onayı olmadan İran'a saldırılar düzenlemesini engellemeyi öngören karar tasarısını onayladı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:48:00+00:00"
-  },
-  {
-   "title": "5 ilde firari FETÖ'cüye bilgi akışı sağlayanlara operasyon",
-   "link": "https://www.trthaber.com/haber/gundem/5-ilde-firari-fetocuye-bilgi-akisi-saglayanlara-operasyon-966242.html",
-   "summary": "Ankara Cumhuriyet Başsavcılığı, FETÖ firarisi Cevheri Güven'e bilgi akışı sağladığı tespit edilen 9 zanlının gözaltına alındığını bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:47:00+00:00"
-  },
-  {
-   "title": "Husiler: Suudi Arabistan'ın Sana'daki saldırısında 8 kişi yaşamını yitirdi, 12 kişi yaralandı",
-   "link": "https://www.aa.com.tr/tr/dunya/husiler-suudi-arabistanin-sanadaki-saldirisinda-8-kisi-yasamini-yitirdi-12-kisi-yaralandi/4155548",
-   "summary": "Yemen'deki İran destekli Husiler, Suudi Arabistan'ın Sana vilayetindeki bir petrol istasyonuna düzenlediği saldırıda 8 kişinin hayatını kaybettiğini, 12 kişinin yaralandığını duyurdu.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T09:43:45+00:00"
-  },
-  {
-   "title": "Cumhurbaşkanı Erhürman, Rum tarafına oyun değiştirici olarak sunduğu öneriyi açıkladı",
-   "link": "https://www.trthaber.com/haber/dunya/cumhurbaskani-erhurman-rum-tarafina-oyun-degistirici-olarak-sundugu-oneriyi-acikladi-966240.html",
-   "summary": "KKTC Cumhurbaşkanı Tufan Erhürman, Birleşmiş Milletler Genel Sekreteri Antonio Guterres öncülüğünde GKRY lideri Nikos Hristodulidis ile 3'lü görüşmenin ardından Rum tarafına \"oyun değiştirici\" olarak sunduğu önerinin,…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:39:00+00:00"
-  },
-  {
-   "title": "Türkiye'nin yapay zekası \"BİLGE\" kullanıma sunuldu",
-   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu/4155538",
-   "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, Türkiye'nin yapay zekası BİLGE'yi kullanıma sunduklarını belirtti.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:37:23+00:00"
-  },
-  {
-   "title": "Japonya'daki Ichikawa Hayvanat Bahçesi, maymun Punch'ın öldüğünü duyurdu",
-   "link": "https://www.trthaber.com/haber/dunya/japonyadaki-ichikawa-hayvanat-bahcesi-maymun-punchin-oldugunu-duyurdu-966239.html",
-   "summary": "Tokyo yakınlarındaki bir hayvanat bahçesi, peluş bir orangutana sarılmasıyla dünya genelinde insanların sevgisini kazanan yavru kar maymunu Punch'ın cuma günü öldüğünü açıkladı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:36:00+00:00"
-  },
-  {
-   "title": "Bakan Bolat: Cari işlemler hesabı art arda dört ay fazla verdi",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-cari-islemler-hesabi-art-arda-dort-ay-fazla-verdi-966238.html",
-   "summary": "Ticaret Bakanı Ömer Bolat temmuz, ağustos ve eylül aylarının ardından ekim ayında da cari işlemler hesabının fazla verdiğini belirterek \"Böylece cari işlemler dengesinde art arda dört ay fazla verilmiştir. \"ifadesini…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:27:00+00:00"
-  },
-  {
-   "title": "Profesyonel futbolcular iki kat daha fazla motor nöron hastalığı riskiyle karşı karşıya",
-   "link": "https://www.trthaber.com/haber/saglik/profesyonel-futbolcular-iki-kat-daha-fazla-motor-noron-hastaligi-riskiyle-karsi-karsiya-966237.html",
-   "summary": "Yeni bir araştırmaya göre profesyonel futbolcular, yaşamları boyunca ortalama bir insana kıyasla iki kat daha fazla motor nöron hastalığına MNH yakalanma riski taşıyor.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:26:00+00:00"
-  },
-  {
-   "title": "Türkiye'nin Türkçe büyük dil modeli Bilge kullanıma sunuldu",
-   "link": "https://www.trthaber.com/haber/gundem/turkiyenin-turkce-buyuk-dil-modeli-bilge-kullanima-sunuldu-966236.html",
-   "summary": "Türk yapay zekası BİLGE bugün kullanıma sunulurken ChatGPT, Claude gibi modellerden farklı olarak kullanıcıların kendi sisteminde çalışacak modellerle kişisel verilerin güçlü şekilde korunması hedefleniyor.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:22:00+00:00"
-  },
-  {
-   "title": "Katil Netanyahu'nun uluslararası mahkemelerdeki davaları sürecek",
-   "link": "https://www.trthaber.com/haber/dunya/katil-netanyahunun-uluslararasi-mahkemelerdeki-davalari-surecek-966234.html",
-   "summary": "Soykırımcı İsrail'de katil Binyamin Netanyahu'nun başbakanlık dönemi, Yashar Partisi lideri Gadi Eisenkot'un hükümeti kurmasıyla sona erse de Gazze'de müsebbibi olduğu soykırım nedeniyle uluslararası mahkemelerdeki…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:20:00+00:00"
-  },
-  {
-   "title": "Sahte diploma soruşturmasında İmamoğlu'nun eski danışmanlarının ifadeleri ortaya çıktı",
-   "link": "https://www.trthaber.com/haber/turkiye/sahte-diploma-sorusturmasinda-imamoglunun-eski-danismanlarinin-ifadeleri-ortaya-cikti-966233.html",
-   "summary": "Ankara Cumhuriyet Başsavcılığınca İBB Başkanlığı görevinden uzaklaştırılan Ekrem İmamoğlu adına Belçika'daki Vrije Universiteit Brussel VUB tarafından verilen lisans diplomasına ilişkin yürütülen soruşturmada,…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:20:00+00:00"
-  },
-  {
-   "title": "Netanyahu'nun başbakanlığı sona erse de Gazze'deki soykırım nedeniyle uluslararası mahkemelerdeki davalar sürecek",
-   "link": "https://www.aa.com.tr/tr/dunya/netanyahunun-basbakanligi-sona-erse-de-gazzedeki-soykirim-nedeniyle-uluslararasi-mahkemelerdeki-davalar-surecek/4155526",
-   "summary": "İsrail'de Binyamin Netanyahu'nun başbakanlık dönemi, Yashar Partisi lideri Gadi Eisenkot'un hükümeti kurmasıyla sona erse de Gazze'de müsebbibi olduğu soykırım nedeniyle uluslararası mahkemelerdeki davaları devam edecek.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T09:19:41+00:00"
-  },
-  {
-   "title": "Brüksel'in kronikleşen uçak gürültüsü sorununa karşı yeni adım",
-   "link": "https://www.trthaber.com/haber/dunya/brukselin-kroniklesen-ucak-gurultusu-sorununa-karsi-yeni-adim-966232.html",
-   "summary": "Belçika'nın başkenti Brüksel'de uzun yıllardır tartışma konusu olan ve belediyelerle bölge sakinlerinin tepkisini çeken uçak gürültüsü sorununa karşı yeni ölçümler yapılarak olası hukuki girişimler için delil toplanacak.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:16:00+00:00"
-  },
-  {
-   "title": "Doğu Afrika Topluluğu ülkelerinde nüfusun yüzde 60'ından fazlası çok boyutlu yoksulluk yaşıyor",
-   "link": "https://www.trthaber.com/haber/dunya/dogu-afrika-toplulugu-ulkelerinde-nufusun-yuzde-60indan-fazlasi-cok-boyutlu-yoksulluk-yasiyor-966231.html",
-   "summary": "Doğu Afrika Topluluğu'na EAC üye 8 ülkede nüfusun yüzde 60'ından fazlasının \"çok boyutlu yoksullukla\" mücadele ettiği bildirildi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T09:07:00+00:00"
-  },
-  {
-   "title": "İsrail'de muhalefete düşen katil Netanyahu, taraftarlarını gösteriye çağırdı",
-   "link": "https://www.trthaber.com/haber/dunya/israilde-muhalefete-dusen-katil-netanyahu-taraftarlarini-gosteriye-cagirdi-966229.html",
-   "summary": "İsrail'de seçimleri kaybederek muhalefete düşen Likud Partisi lideri katil Binyamin Netanyahu, taraftarlarını yarın akşam Tel Aviv'deki Kaplan Caddesi'nde düzenlenecek gösteriye katılmaya çağırdı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:59:00+00:00"
-  },
-  {
-   "title": "İsrail'de muhalefete düşen Netanyahu, taraftarlarını gösteriye çağırdı",
-   "link": "https://www.aa.com.tr/tr/dunya/israilde-muhalefete-dusen-netanyahu-taraftarlarini-gosteriye-cagirdi/4155497",
-   "summary": "İsrail'de seçimleri kaybederek muhalefete düşen Likud Partisi lideri Binyamin Netanyahu, taraftarlarını yarın akşam Tel Aviv'deki Kaplan Caddesi'nde düzenlenecek gösteriye katılmaya çağırdı.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:57:38+00:00"
-  },
-  {
-   "title": "Cumhurbaşkanı Erdoğan'dan görme engelli Meryem ve Elif'e hediye",
-   "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-hediye-966230.html",
-   "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan ve eşi Emine Erdoğan, Dünya Engelliler Günü'ndeki performanslarıyla kendilerine duygu dolu anlar yaşatan Meryem Aladağ ve Elif Doğu'ya tablet hediye etti.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:57:00+00:00"
-  },
-  {
-   "title": "Bakan Fidan: Soykırıma karşı durmak bölge ülkeleri olarak en temel ahlaki pusulamızdır",
-   "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-soykirima-karsi-durmak-bolge-ulkeleri-olarak-en-temel-ahlaki-pusulamizdir-966228.html",
-   "summary": "Dışişleri Bakanı Hakan Fidan, \"Gazze'de yaşanan soykırıma, Batı Şeria'daki işgale karşı durmak bölge ülkeleri olarak en temel ahlaki pusulamızdır. Bölgemizde kalıcı ve adil bir barış ancak başkenti Doğu Kudüs olan…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:51:00+00:00"
-  },
-  {
-   "title": "ABD'li Kongre üyeleri Nvidia CEO'su Huang'ın ifadelerinin güvenlik endişelerini gidermediğini belirtti",
-   "link": "https://www.aa.com.tr/tr/dunya/abdli-kongre-uyeleri-nvidia-ceosu-huangin-ifadelerinin-guvenlik-endiselerini-gidermedigini-belirtti/4155485",
-   "summary": "ABD'de Kongre üyeleri, Nvidia Üst Yöneticisi Jensen Huang'ın Temsilciler Meclisi İstihbarat Komitesi'nde verdiği kapalı oturum ifadesinin ardından ulusal güvenlik endişelerinin devam ettiğini belirtti.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:48:11+00:00"
-  },
-  {
-   "title": "Pendik'te İETT otobüsü ile minibüsün çarpıştığı kazada 6 kişi yaralandı",
-   "link": "https://www.aa.com.tr/tr/gundem/pendikte-iett-otobusu-ile-minibusun-carpistigi-kazada-6-kisi-yaralandi/4155484",
-   "summary": "Pendik'te İETT otobüsü ile yolcu minibüsünün çarpışması sonucu 6 kişi yaralandı.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:47:57+00:00"
-  },
-  {
-   "title": "Yeni Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz partisinden istifa etti",
-   "link": "https://www.bbc.com/turkce/articles/c6ewvqpw749ro?at_medium=RSS&at_campaign=rss",
-   "summary": "Yeni Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, partisinden ve parti bünyesindeki görevlerinden istifa ettiğini açıkladı.",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3609/live/1735e780-f530-11f1-a177-cdd300155b36.png",
-   "published": "2026-12-11T08:47:23+00:00"
   },
   {
    "title": "Cari denge 4 aydır fazla veriyor",
@@ -461,42 +1136,6 @@
    "published": "2026-12-11T08:44:26+00:00"
   },
   {
-   "title": "Helikopterin alamadığı hastaya snowtrack ambulansla ulaşıldı",
-   "link": "https://www.trthaber.com/haber/turkiye/helikopterin-alamadigi-hastaya-snowtrack-ambulansla-ulasildi-966225.html",
-   "summary": "Erzurum'da ambulans helikopterin iniş yapamadığı mezrada mahsur kalan 58 yaşındaki hastaya, helikopterden alınan koordinatlar doğrultusunda snowtrack ambulansla 7 saatlik zorlu yolculuğun ardından ulaşıldı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:44:00+00:00"
-  },
-  {
-   "title": "Araç plakalarında yeni dönem 1 Ocak'ta başlıyor",
-   "link": "https://www.trthaber.com/haber/gundem/arac-plakalarinda-yeni-donem-1-ocakta-basliyor-966226.html",
-   "summary": "Yeni yılda Türkiye Şoförler ve Otomobilciler Federasyonunca üretilerek ülke genelinde tüm şoför odalarına dağıtımı yapılan yeni plaka kalıpları kullanılmaya başlanacak.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:41:00+00:00"
-  },
-  {
-   "title": "Pendik'te İETT otobüsü ile minibüsün çarpıştı: 6 yaralı",
-   "link": "https://www.trthaber.com/haber/turkiye/pendikte-iett-otobusu-ile-minibusun-carpisti-6-yarali-966224.html",
-   "summary": "Pendik'te İETT otobüsü ile yolcu minibüsünün çarpışması sonucu 6 kişi yaralandı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:41:00+00:00"
-  },
-  {
-   "title": "Çin Devlet Başkanı Şi, G20 Zirvesi'ne katılmak için ABD'yi ziyaret edecek",
-   "link": "https://www.aa.com.tr/tr/dunya/cin-devlet-baskani-si-g20-zirvesine-katilmak-icin-abdyi-ziyaret-edecek/4155466",
-   "summary": "Çin Devlet Başkanı Şi Cinping'in, ABD'de düzenlenecek Grup 20 (G20) Zirvesi'ne katılmak üzere bu ülkeyi ziyaret edeceği bildirildi.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:36:44+00:00"
-  },
-  {
    "title": "MÜSİAD Genel Başkanı Özdemir'den 2027 için üretimde dönüşüm çağrısı",
    "link": "https://www.aa.com.tr/tr/ekonomi/musiad-genel-baskani-ozdemirden-2027-icin-uretimde-donusum-cagrisi/4155465",
    "summary": "MÜSİAD Genel Başkanı Burhan Özdemir, \"İhracat kanallarında özellikle jeopolitik değişkenliklerden ötürü Çin'in etkisi ve benzeri nedenlerle rekabetçiliğimizi kaybettiğimiz ve tesislerimizin bir kısmının atıl hale…",
@@ -504,24 +1143,6 @@
    "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T08:36:09+00:00"
-  },
-  {
-   "title": "TBMM Başkanı Numan Kurtulmuş Suriye'de",
-   "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-numan-kurtulmus-suriyede-966223.html",
-   "summary": "Türkiye Büyük Millet Meclisi Başkanı Numan Kurtulmuş ve beraberindeki heyet, resmi ziyarette bulunmak üzere Suriyenin başkenti Şama gitti.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:35:00+00:00"
-  },
-  {
-   "title": "Babasına boyun masajı yaptırdı, beyin damarı yırtıldı",
-   "link": "https://www.trthaber.com/haber/turkiye/babasina-boyun-masaji-yaptirdi-beyin-damari-yirtildi-966222.html",
-   "summary": "Konya'da babasına boyun masajı yaptırdıktan birkaç gün sonra vücudunun sol tarafında uyuşma yaşayan kişinin beyin damarındaki yırtılma tedavi edildi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:32:00+00:00"
   },
   {
    "title": "Bakan Şimşek: Enerji fiyatlarının yüksek seyri, enerjide dışa bağımlılığımızı azaltmanın önemini ortaya koyuyor",
@@ -533,85 +1154,13 @@
    "published": "2026-12-11T08:31:45+00:00"
   },
   {
-   "title": "ABD'nin İsrail Büyükelçiliğinden Eisenkot hükümetine Gazze'deki \"barış planı\"nın uygulanması vurgusu",
-   "link": "https://www.aa.com.tr/tr/dunya/abdnin-israil-buyukelciliginden-eisenkot-hukumetine-gazzedeki-baris-planinin-uygulanmasi-vurgusu/4155454",
-   "summary": "ABD'nin İsrail Büyükelçiliği, Eisenkot hükümetini tebrik ederek, İran'a karşı işbirliği ve Trump'ın Gazze'ye ilişkin \"barış planı\"nın uygulanması başta olmak üzere ortak öncelikler doğrultusunda yakın ilişkileri…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:26:21+00:00"
-  },
-  {
    "title": "Türkiye'nin elma ihracatının yüzde 16'sı Batı Akdeniz'den",
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiyenin-elma-ihracatinin-yuzde-16si-bati-akdenizden/4155451",
    "summary": "Türkiye'de, bu yıl iklim şartlarının elverişli oluşuyla üretimi verimli geçen elmanın ihracatı, yılın 11 ayında 143 milyon 267 bin dolara ulaştı.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T08:24:02+00:00"
-  },
-  {
-   "title": "Yerli üretim logosunda tam uyum hedefi",
-   "link": "https://www.trthaber.com/haber/ekonomi/yerli-uretim-logosunda-tam-uyum-hedefi-966221.html",
-   "summary": "Ticaret Bakanlığı, Türkiye'de üretilip perakende satışa sunulan ürünlerin fiyat etiketi ve listelerinde bulunması gereken \"yerli üretim\" logosu uygulamasına, sahada tam uyumun sağlanmasına yönelik çalışmalarını…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:24:00+00:00"
-  },
-  {
-   "title": "ABD olası bir uzay savaşına, yapay zekayla entegre \"Project Pericles\" planıyla hazırlanıyor",
-   "link": "https://www.aa.com.tr/tr/dunya/abd-olasi-bir-uzay-savasina-yapay-zekayla-entegre-project-pericles-planiyla-hazirlaniyor/4155449",
-   "summary": "ABD, uzayda yaşanabilecek bir savaş için hazırladığını duyurduğu yeni \"Project Pericles\" ile yapay zeka desteğiyle ordunun savaş kapasitelerinde tam entegrasyon hedefliyor.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:23:20+00:00"
-  },
-  {
-   "title": "Ücretsiz tarama sayesinde kanseri erken evrede yendi",
-   "link": "https://www.trthaber.com/haber/saglik/ucretsiz-tarama-sayesinde-kanseri-erken-evrede-yendi-966219.html",
-   "summary": "Erzurumlu 71 yaşındaki emekli imam Maşuk Yıldız, Sağlıklı Hayat Merkezi'nde SHM yaptırdığı ücretsiz gaitada gizli kan testi sayesinde erken evrede tespit edilen kolon kanserini tedaviyle yendi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:22:00+00:00"
-  },
-  {
-   "title": "Türkiye'nin su ürünleri ihracatı rekor tazeledi",
-   "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-su-urunleri-ihracati-rekor-tazeledi-966218.html",
-   "summary": "Geçen yıl 2 milyar 235 milyon dolarla cumhuriyet tarihi ihracat rekorunu kıran Türk su ürünleri sektörü, bu yılın 11 ayında 2 milyar 392 milyon 791 bin dolarlık dış satımla geçen yılı geride bıraktı.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:21:00+00:00"
-  },
-  {
-   "title": "Türk sporunda 2026'da tarihi başarılar: 27 altın madalya",
-   "link": "https://www.trthaber.com/haber/spor/turk-sporunda-2026da-tarihi-basarilar-27-altin-madalya-966220.html",
-   "summary": "Türkiye, 2026 yılında olimpik branşlarda Avrupa ve dünya şampiyonalarında 27 altın madalya kazandı. Emre Sakçı yüzmede büyükler kategorisinde ilk dünya şampiyonluğunu elde ederken, Rıza Kayaalp 13. Avrupa…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:19:00+00:00"
-  },
-  {
-   "title": "İran: İsrail limanlarını kullanan gemiler 2 yıl Hürmüz Boğazı'ndan geçemeyecek",
-   "link": "https://www.trthaber.com/haber/dunya/iran-israil-limanlarini-kullanan-gemiler-2-yil-hurmuz-bogazindan-gecemeyecek-966216.html",
-   "summary": "İran'ın Basra Körfezi Su Yolu Yönetim Kurumu, 1 Ocak 2027'den itibaren İsrail limanlarına uğrayan gemilerin Hürmüz Boğazı'ndan geçişine 2 yıl boyunca izin verilmeyeceğini bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:19:00+00:00"
-  },
-  {
-   "title": "Bakan Şimşek: Dış dengede elde edilen kazanımları kalıcı hale getireceğiz",
-   "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-dis-dengede-elde-edilen-kazanimlari-kalici-hale-getirecegiz-966217.html",
-   "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, \"Önümüzdeki dönemde yerli ve yenilenebilir kaynakların enerji arzındaki payını artıran, katma değerli üretimi destekleyen politikalarımızı sürdüreceğiz. Böylece dış dengede elde…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:18:00+00:00"
   },
   {
    "title": "Fenerbahçe'de Ramil Guliyev'in \"olimpiyat ve altyapı\" planı",
@@ -621,15 +1170,6 @@
    "category": "Spor",
    "image": null,
    "published": "2026-12-11T08:17:08+00:00"
-  },
-  {
-   "title": "İngiliz prens, Macron ve Sam Altman dahil birçok kişinin kimlik bilgilerinin sızdırıldığı iddiası",
-   "link": "https://www.trthaber.com/haber/dunya/ingiliz-prens-macron-ve-sam-altman-dahil-bircok-kisinin-kimlik-bilgilerinin-sizdirildigi-iddiasi-966215.html",
-   "summary": "Siber güvenlik araştırmacısı Eaton Zveare, güvenlik açığını kullanarak, aralarında İngiltere Kralı Charles'ın oğlu Sussex Dükü Prens Harry ve eşi Meghan Markle, Fransa Cumhurbaşkanı Macron, İngiltere'nin eski…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:17:00+00:00"
   },
   {
    "title": "Türkiye'nin su ürünleri ihracatı yıl bitmeden rekor tazeledi",
@@ -654,7 +1194,7 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-100-tonluk-altin-uretimi-hedefine-sorumlu-madencilik-ilkeleriyle-ilerliyor/4155427",
    "summary": "Türkiye'nin yıllık altın üretimini 100 tona çıkarma hedefi, sorumlu madencilik uygulamaları çerçevesinde çevrenin korunması ve toplum güvenliğinin sağlanması başlıklarını da gündeme taşıyor.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T08:10:31+00:00"
   },
@@ -672,18 +1212,9 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/trakya-2026yi-2-7-milyar-dolarlik-ihracatla-kapatmaya-hazirlaniyor/4155422",
    "summary": "Avrupa ve İstanbul'a yakınlığının yanı sıra deniz, demir yolu ve kara yolu gibi lojistik imkanlarıyla yatırımcıların gözdesi haline gelen Trakya'da, yılın yaklaşık 2,7 milyar dolarlık ihracatla kapanması bekleniyor.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T08:09:46+00:00"
-  },
-  {
-   "title": "Filistinlilere yönelik baskı politikalarına öncülük eden aşırı sağcı İsrailli Bakan Ben-Gvir muhalefete düştü",
-   "link": "https://www.aa.com.tr/tr/dunya/filistinlilere-yonelik-baski-politikalarina-onculuk-eden-asiri-sagci-israilli-bakan-ben-gvir-muhalefete-dustu/4155419",
-   "summary": "Gazze'de Filistinlilerin zorla yerinden edilmesini savunan aşırı sağcı İsrail Ulusal Güvenlik Bakanı Itamar Ben-Gvir, Gadi Eisenkot liderliğindeki yeni koalisyon hükümetinin kurulmasıyla görevinden ayrılarak muhalefete…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:08:49+00:00"
   },
   {
    "title": "Çin'in 1 trilyon doları aşan ticaret fazlası ve üretim tekeli küresel dengeleri zorluyor",
@@ -699,7 +1230,7 @@
    "link": "https://www.aa.com.tr/tr/ekonomi/beyaz-et-sektoru-cine-ihracata-hazir/4155413",
    "summary": "Çin'in Türkiye'den kanatlı eti ihracatına uyguladığı kısıtlamaları kaldırmasının beyaz et sektörüne olumlu yansıması, bu ülkenin tavuk ayağı başta olmak üzere diğer ürünleri doğrudan Türkiye'den ihraç etmesi bekleniyor.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T08:07:40+00:00"
   },
@@ -711,15 +1242,6 @@
    "category": "Spor",
    "image": null,
    "published": "2026-12-11T08:07:26+00:00"
-  },
-  {
-   "title": "Sayıştay'tan İBB'de fazladan maaş tespiti: Fiilen görevi yok, maaşı var",
-   "link": "https://www.trthaber.com/haber/gundem/sayistaytan-ibbde-fazladan-maas-tespiti-fiilen-gorevi-yok-maasi-var-966214.html",
-   "summary": "Sayıştay Başkanlığının İstanbul Büyükşehir Belediyesine İBB ilişkin 2025 Yılı Denetim Raporu'nda, İBB'de fiilen daire başkanlığı yapmadığı halde bu ünvanın maaşını alan kişiler olduğu tespit edildi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T08:06:00+00:00"
   },
   {
    "title": "Milli boccia sporcusu Yücel Coşgun'un hedefi Kazakistan'da madalya",
@@ -749,33 +1271,6 @@
    "published": "2026-12-11T08:03:00+00:00"
   },
   {
-   "title": "İsrailli gazeteci Levy, Eisenkot ile Gazze'de iyileşme beklenirken köklü değişim olmayacağını düşünüyor",
-   "link": "https://www.aa.com.tr/tr/dunya/israilli-gazeteci-levy-eisenkot-ile-gazzede-iyilesme-beklenirken-koklu-degisim-olmayacagini-dusunuyor/4155396",
-   "summary": "İsrailli gazeteci Gideon Levy, Binyamin Netanyahu döneminin ardından Yashar Partisi lideri Gadi Eisenkot başbakanlığında kurulan yeni koalisyon hükümeti döneminde Gazze için iyileşme beklediğini ancak \"köklü bir…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:02:50+00:00"
-  },
-  {
-   "title": "Dünya genelinde büyüyen siber suçlar Afrika'yı da tehdit ediyor",
-   "link": "https://www.aa.com.tr/tr/dunya/dunya-genelinde-buyuyen-siber-suclar-afrikayi-da-tehdit-ediyor/4155394",
-   "summary": "Dünya genelinde giderek büyüyen dijital dolandırıcılık ve siber suçlar, Afrika'da da dijitalleşmenin hızlanmasıyla farklı biçimlerde kendini gösterirken bireyleri ve kurumları yeni nesil suç yöntemleriyle karşı karşıya…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:02:18+00:00"
-  },
-  {
-   "title": "İsrail’de güvenoyu alarak göreve başlayan Başbakan Eisenkot, Ağlama Duvarı’na gitti",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-de-guvenoyu-alarak-goreve-baslayan-basbakan-eisenkot-aglama-duvari-na-gitti/4155392",
-   "summary": "İsrail Meclisinden güvenoyu almasının ardından yemin ederek göreve başlayan Başbakan Gadi Eisenkot'un işgal altındaki Doğu Kudüs'ün Eski Şehir bölgesinde bulunan Burak (Ağlama) Duvarı'na gittiği bildirildi.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T08:00:30+00:00"
-  },
-  {
    "title": "Dario Amodei: Time dergisinin 'Yılın Kişisi' seçtiği isim kim?",
    "link": "https://www.bbc.com/turkce/articles/cv0l3yykwy0po?at_medium=RSS&at_campaign=rss",
    "summary": "Yapay zeka devi Anthropic'in yöneticisi Dario Amodei, Time dergisi tarafından 2026 yılın kişisi seçildi. Amodei, hızla gelişen yapay zeka teknolojisine dair sıkı denetim ve güvenlik önlemleri alınması gerektiğini…",
@@ -783,15 +1278,6 @@
    "category": "Dünya",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
    "published": "2026-12-11T07:59:41+00:00"
-  },
-  {
-   "title": "Ukrayna: Rusya'nın saldırılarında 6 sivil hayatını kaybetti ve 20 kişi yaralandı",
-   "link": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-saldirilarinda-6-sivil-hayatini-kaybetti-ve-20-kisi-yaralandi-966213.html",
-   "summary": "Ukrayna Devlet Acil Durum Servisi DSNS, Rus ordusunun ülkenin farklı bölgelerine yönelik hava saldırılarında 6 sivilin yaşamını yitirdiğini ve 20 kişinin yaralandığını bildirdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:59:00+00:00"
   },
   {
    "title": "FIVB Kadınlar Dünya Kulüpler Şampiyonası'nda yarı final heyecanı yaşanacak",
@@ -803,69 +1289,6 @@
    "published": "2026-12-11T07:46:10+00:00"
   },
   {
-   "title": "ABD'nin ilk Müslüman senatörü Sayed, Netanyahu'nun işlediği suçlardan hesap vermesi gerektiğini söyledi",
-   "link": "https://www.trthaber.com/haber/dunya/abdnin-ilk-musluman-senatoru-sayed-netanyahunun-isledigi-suclardan-hesap-vermesi-gerektigini-soyledi-966210.html",
-   "summary": "ABD'de 3 Kasım'da yapılan ara seçimlerde ülkenin ilk Müslüman senatörü seçilen Mısır kökenli Abdul elSayed, İsrail'de iktidarı sona eren Binyamin Netanyahu'nun Gazze'deki soykırım dahil \"tarif edilemez\" eylemlerden…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:46:00+00:00"
-  },
-  {
-   "title": "Nijer Cumhurbaşkanı: Türkiye ile işbirliği gelişti ve ortak projeler somutlaştı",
-   "link": "https://www.trthaber.com/haber/dunya/nijer-cumhurbaskani-turkiye-ile-isbirligi-gelisti-ve-ortak-projeler-somutlasti-966211.html",
-   "summary": "Nijer Cumhurbaşkanı Abdurrahman Tchiani, Türkiye ile Nijer arasındaki işbirliğinin geliştiğini, ortak projelerin somutlaştığını ve iki ülkenin birlikte çalışmaya devam edeceğini belirtti.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:42:00+00:00"
-  },
-  {
-   "title": "Bilim insanları Londra Kulesi'nde çıkarılan iskeletlerin gizemini çözmeye çalışıyor",
-   "link": "https://www.trthaber.com/haber/dunya/bilim-insanlari-londra-kulesinde-cikarilan-iskeletlerin-gizemini-cozmeye-calisiyor-966208.html",
-   "summary": "Arkeologlar geçen yıl kraliyet sarayında son 30 yılın en büyük kazısını gerçekleştirerek 20'den fazla kişiye ait kalıntılar keşfetti. İskeletler, Kulenin inşa edildiği 11'inci yüzyıldan 17'nci yüzyıla kadar uzanan 600…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:39:00+00:00"
-  },
-  {
-   "title": "Motorlu araç sigortalarında yeni dönem",
-   "link": "https://www.trthaber.com/haber/ekonomi/motorlu-arac-sigortalarinda-yeni-donem-966209.html",
-   "summary": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine asgari standartlar getirilirken sigorta şirketleri nakit tazminat ödemelerini KDV dahil tutar üzerinden gerçekleştirecek ve hasar dosyalarının elektronik ortamda…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:38:00+00:00"
-  },
-  {
-   "title": "Güney Kore ve ABD, nükleer denizaltı görüşmelerini yeniden başlatma konusunda anlaştı",
-   "link": "https://www.trthaber.com/haber/dunya/guney-kore-ve-abd-nukleer-denizalti-gorusmelerini-yeniden-baslatma-konusunda-anlasti-966207.html",
-   "summary": "Güney Kore ve ABD'nin nükleer denizaltılar ve nükleer yakıt zenginleştirme konusundaki görüşmeleri yeniden başlatma konusunda anlaştığı bildirildi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:38:00+00:00"
-  },
-  {
-   "title": "İstanbul'a 478 kilo uyuşturucu ele geçirildi",
-   "link": "https://www.trthaber.com/haber/gundem/istanbula-478-kilo-uyusturucu-ele-gecirildi-966206.html",
-   "summary": "İçişleri Bakanlığı, İstanbul'da düzenlenen operasyonda 478 kilo 450 gram uyuşturucu ele geçirildiğini ve 2 kişinin gözaltına alındığını duyurdu.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:37:00+00:00"
-  },
-  {
-   "title": "Marmarabirlik üreticilere 651 milyon lira ödeme yapacak",
-   "link": "https://www.trthaber.com/haber/ekonomi/marmarabirlik-ureticilere-651-milyon-lira-odeme-yapacak-966204.html",
-   "summary": "Marmara Zeytin Tarım Satış Kooperatifleri Birliği Marmarabirlik, 20262027 iş yılı ürün alım kampanyası kapsamında üretici ortaklarına 651 milyon liralık ödeme yapacak.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:37:00+00:00"
-  },
-  {
    "title": "AB, işletmelere dijital cüzdan sağlanması konusunda anlaştı",
    "link": "https://www.aa.com.tr/tr/ekonomi/ab-isletmelere-dijital-cuzdan-saglanmasi-konusunda-anlasti/4155352",
    "summary": "Avrupa Birliği (AB) kurumları, işletmelerin kamu kurumlarıyla ve birbirleriyle olan işlemlerini kolaylaştıracak dijital cüzdan uygulamasına ilişkin düzenlemede anlaşmaya vardı.",
@@ -873,15 +1296,6 @@
    "category": "Ekonomi",
    "image": null,
    "published": "2026-12-11T07:36:46+00:00"
-  },
-  {
-   "title": "Time dergisinin Yılın Kişisi seçtiği Dario Amodei kim?",
-   "link": "https://www.trthaber.com/haber/dunya/time-dergisinin-yilin-kisisi-sectigi-dario-amodei-kim-966205.html",
-   "summary": "Time dergisi, yapay zeka devi Anthropic'in Üst Yöneticisi CEO Dario Amodei'yi 2026 \"Yılın Kişisi\" seçti.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:36:00+00:00"
   },
   {
    "title": "Motorlu araç sigortalarında hasar ve tazminat işlemlerine yeni düzenleme",
@@ -902,87 +1316,6 @@
    "published": "2026-12-11T07:35:30+00:00"
   },
   {
-   "title": "Ödemeler dengesi verileri açıklandı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/odemeler-dengesi-verileri-aciklandi/4155345",
-   "summary": "Türkiye'nin cari işlemler hesabında ekim ayında 1 milyar 43 milyon dolarlık, altın ve enerji hariç cari işlemler hesabında da 8 milyar 151 milyon dolarlık fazla verildi.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T07:32:21+00:00"
-  },
-  {
-   "title": "Aralık ayı Piyasa Katılımcıları Anketi yayımlandı",
-   "link": "https://www.trthaber.com/haber/ekonomi/aralik-ayi-piyasa-katilimcilari-anketi-yayimlandi-966203.html",
-   "summary": "Türkiye Cumhuriyet Merkez Bankasının TCMB aralık ayı Piyasa Katılımcıları Anketi'ne göre Tüketici Fiyat Endeksi'nde TÜFE yıl sonu artış beklentisi yüzde 30,04'ten yüzde 29,93'e geriledi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:31:00+00:00"
-  },
-  {
-   "title": "Oto servisleri araç içi kamerayı kapatabilir mi?",
-   "link": "https://www.trthaber.com/haber/gundem/oto-servisleri-arac-ici-kamerayi-kapatabilir-mi-966197.html",
-   "summary": "Son dönemlerde özellikle oto servislerinde araç içi kameraya yansıyan usulsüzlükler benim de başıma benzeri gelir mi? tedirginliğine yol açıyor. Öte yandan kimi oto servisleri tamir için gelen araçta bulunan kamerayı…",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:30:00+00:00"
-  },
-  {
-   "title": "Ticaret satış hacmi ekimde yıllık bazda azalırken perakende satış hacmi arttı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ticaret-satis-hacmi-ekimde-yillik-bazda-azalirken-perakende-satis-hacmi-artti/4155340",
-   "summary": "",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T07:27:13+00:00"
-  },
-  {
-   "title": "Toplam ciro endeksi ekimde yıllık bazda arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/toplam-ciro-endeksi-ekimde-yillik-bazda-artti-966199.html",
-   "summary": "Takvim etkisinden arındırılmış sanayi, inşaat, ticaret ve hizmet sektörleri toplam ciro endeksi, ekimde geçen yılın aynı ayına göre yüzde 29 yükseldi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:23:00+00:00"
-  },
-  {
-   "title": "Firari cinayet zanlısını yemek kokusu ele verdi",
-   "link": "https://www.trthaber.com/haber/turkiye/firari-cinayet-zanlisini-yemek-kokusu-ele-verdi-966200.html",
-   "summary": "Rize'nin Güneysu ilçesinde bir kişiyi öldürdükten sonra kaçan ve arama çalışmalarının 6. gününde yakalanan firari zanlı Ali Apar'ın, saklandığı boş evden gelen yemek kokusu sayesinde tespit edildiği öğrenildi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:22:00+00:00"
-  },
-  {
-   "title": "Perakende satış hacmi ekimde yıllık bazda arttı",
-   "link": "https://www.trthaber.com/haber/ekonomi/perakende-satis-hacmi-ekimde-yillik-bazda-artti-966198.html",
-   "summary": "Ticaret satış hacmi ekimde yıllık bazda yüzde 4,3 gerilerken perakende satış hacmi yüzde 5,6 yükseliş gösterdi.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-11T07:21:00+00:00"
-  },
-  {
-   "title": "Toplam ciro endeksi ekimde yıllık bazda yüzde 29 arttı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/toplam-ciro-endeksi-ekimde-yillik-bazda-yuzde-29-artti/4155334",
-   "summary": "Takvim etkisinden arındırılmış sanayi, inşaat, ticaret ve hizmet sektörleri toplam ciro endeksi, ekimde geçen yılın aynı ayına göre yüzde 29 yükseldi.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T07:19:51+00:00"
-  },
-  {
-   "title": "Borsa güne düşüşle başladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gune-dususle-basladi/4155322",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, güne yüzde 1,16 düşüşle 10.713,57 puandan başladı.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T07:02:36+00:00"
-  },
-  {
    "title": "Futbolda haftanın programı",
    "link": "https://www.aa.com.tr/tr/spor/futbolda-haftanin-programi/4155319",
    "summary": "Futbolda Trendyol Süper Lig'e 15, Trendyol 1. Lig'e 18, Nesine 2. Lig ve Nesine 3. Lig'e ise 16. hafta müsabakalarıyla devam edilecek.",
@@ -992,103 +1325,13 @@
    "published": "2026-12-11T06:58:24+00:00"
   },
   {
-   "title": "İsrail ordusunun Gazze'ye düzenlediği saldırıda yeni evli çift hayatını kaybetti",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusunun-gazzeye-duzenledigi-saldirida-yeni-evli-cift-hayatini-kaybetti/4155318",
-   "summary": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'ne düzenlediği saldırıda kısa süre önce evlenen Filistinli çift hayatını kaybetti, 7 kişi yaralandı.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T06:58:11+00:00"
-  },
-  {
    "title": "Galatasaray, Süper Lig'de Eyüpspor ile karşılaşacak",
    "link": "https://www.aa.com.tr/tr/spor/galatasaray-super-ligde-eyupspor-ile-karsilasacak/4155316",
-   "summary": "Galatasaray, Trendyol Süper Lig'in 15. haftasında yarın Eyüpspor'a konuk olacak.",
+   "summary": "Galatasaray, Trendyol Süper Lig'in 15. haftasında bugün Eyüpspor'a konuk olacak.",
    "source": "AA",
    "category": "Spor",
    "image": null,
    "published": "2026-12-11T06:56:57+00:00"
-  },
-  {
-   "title": "İsrail ordusu Batı Şeria'da öldürdüğü Filistinlinin aile evini patlayıcılarla yıktı",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-ordusu-bati-seriada-oldurdugu-filistinlinin-aile-evini-patlayicilarla-yikti/4155310",
-   "summary": "İsrail ordusu, mayıs ayında öldürdüğü ve naaşını alıkoymaya devam ettiği 31 yaşındaki Filistinli Emced en-Netşe'nin, işgal altındaki Batı Şeria'nın El Halil kentinde ailesinin de yaşadığı binadaki evini patlayıcılarla…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T06:42:50+00:00"
-  },
-  {
-   "title": "UAEA Başkanı Grossi, İran'da süren savaşı \"zaman kaybı\" olarak nitelendirdi",
-   "link": "https://www.aa.com.tr/tr/dunya/uaea-baskani-grossi-iranda-suren-savasi-zaman-kaybi-olarak-nitelendirdi/4155305",
-   "summary": "Uluslararası Atom Enerjisi Ajansı (UAEA) Başkanı Rafael Mariano Grossi, ABD'nin İran'a yönelik yürüttüğü savaşı \"zaman kaybı\" olarak nitelendirerek, bunun İran'ın nükleer programını yavaşlatmadığını söyledi.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T06:34:06+00:00"
-  },
-  {
-   "title": "PET cips ithalatında uygulanan korunma önlemi 3 yıl daha devam edecek",
-   "link": "https://www.aa.com.tr/tr/ekonomi/pet-cips-ithalatinda-uygulanan-korunma-onlemi-3-yil-daha-devam-edecek/4155299",
-   "summary": "Polietilen tereftalat (PET) cips ithalatında uygulanan korunma önleminin 3 yıl daha sürdürülmesi kararlaştırıldı.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T06:19:32+00:00"
-  },
-  {
-   "title": "Yeni Zelanda Merkez Bankası \"siber tehdit\" nedeniyle internet sitesini erişime kapattı",
-   "link": "https://www.aa.com.tr/tr/dunya/yeni-zelanda-merkez-bankasi-siber-tehdit-nedeniyle-internet-sitesini-erisime-kapatti-/4155295",
-   "summary": "Yeni Zelanda Merkez Bankası (RBNZ), siber tehditlere karşı tespit edilen açıklar nedeniyle internet sitesini geçici olarak erişime kapattı.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-11T06:17:22+00:00"
-  },
-  {
-   "title": "Küresel piyasalar Fed'in faiz artırımlarını sürdüreceği beklentisi ve yapay zeka endişeleriyle negatif seyrediyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/kuresel-piyasalar-fedin-faiz-artirimlarini-surdurecegi-beklentisi-ve-yapay-zeka-endiseleriyle-negatif-seyrediyor/4155291",
-   "summary": "Küresel piyasalar, ABD'de devam eden enflasyonist baskılarla ABD Merkez Bankasının faiz artırımlarına devam edeceğine yönelik öngörülerin gücünü koruması, yapay zeka altyapı yatırımlarının sürdürülebilirliğine ilişkin…",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T06:07:38+00:00"
-  },
-  {
-   "title": "Hazine ve Maliye Bakanlığı 10 stajyer muhasebat kontrolörü alacak",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakanligi-10-stajyer-muhasebat-kontroloru-alacak/4155284",
-   "summary": "Hazine ve Maliye Bakanlığı, 10 stajyer muhasebat kontrolörü istihdam edecek.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T06:03:06+00:00"
-  },
-  {
-   "title": "Lisanslı depoculuk faaliyetlerinde uygulanacak idari para cezaları güncellendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/lisansli-depoculuk-faaliyetlerinde-uygulanacak-idari-para-cezalari-guncellendi/4155267",
-   "summary": "Lisanslı depoculuk faaliyetlerinde gelecek yıl uygulanacak idari para cezaları 113 bin 764 lira ile 2 milyon 308 bin 836 lira arasında olacak.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T05:30:21+00:00"
-  },
-  {
-   "title": "Rekabet cezalarının alt sınırı 2027 yılı için 386 bin 666 lira olarak belirlendi",
-   "link": "https://www.aa.com.tr/tr/ekonomi/rekabet-cezalarinin-alt-siniri-2027-yili-icin-386-bin-666-lira-olarak-belirlendi/4155266",
-   "summary": "Rekabetin Korunması Hakkında Kanun'da yer alan idari para cezalarının alt sınırı, 2027 yılı için yeniden değerleme oranı esas alınarak 386 bin 666 lira 40 kuruşa yükseltildi.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-11T05:27:14+00:00"
-  },
-  {
-   "title": "Diana'nın ikonik 'intikam elbisesini' alan kurum belli oldu",
-   "link": "https://www.bbc.com/turkce/articles/c9vg2zy06m18o?at_medium=RSS&at_campaign=rss",
-   "summary": "Galler Prensesi Diana'nın ikonik \"intikam elbisesi\", New York'ta düzenlenen bir müzayedede 5,8 milyon dolara (yaklaşık 300 milyon TL) satıldı.",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7f97/live/b08caeb0-f48a-11f1-82ed-d7a9ea026b70.jpg",
-   "published": "2026-12-11T00:50:36+00:00"
   },
   {
    "title": "Irak'ta Bağdat-Erbil uzlaşısı ne kadar kalıcı, Türkiye süreci nasıl izliyor?",
@@ -1100,15 +1343,6 @@
    "published": "2026-12-11T00:46:13+00:00"
   },
   {
-   "title": "Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?",
-   "link": "https://www.bbc.com/turkce/articles/cmly7p72880do?at_medium=RSS&at_campaign=rss",
-   "summary": "Kurduğu koalisyon hükümeti 10 Aralık Perşembe günü İsrail parlamentosundan güvenoyu alan Gadi Eisenkot, İsrail'in yeni başbakanı oldu. Eisenkot'un Türkiye'ye yaklaşımı nasıl? Netanyahu'nun görevden ayrılmasıyla,…",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9306/live/248f4c80-f42e-11f1-b924-9d3bb8c76148.jpg",
-   "published": "2026-12-11T00:43:51+00:00"
-  },
-  {
    "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
    "link": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss",
    "summary": "ABD Başkanı Donald Trump 10 Aralık Perşembe günü, Irak'ın Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta Cumhurbaşkanı Recep Tayyip Erdoğan ile…",
@@ -1116,240 +1350,6 @@
    "category": "Dünya",
    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bda4/live/cac89070-f4f6-11f1-8195-9b194497d3ab.jpg",
    "published": "2026-12-11T00:15:50+00:00"
-  },
-  {
-   "title": "UEFA Avrupa Ligi'nin 6. haftası 9 maçla sona erdi",
-   "link": "https://www.aa.com.tr/tr/spor/uefa-avrupa-liginin-6-haftasi-9-macla-sona-erdi/4155202",
-   "summary": "Avrupa futbolunun kulüp düzeyindeki iki numaralı turnuvasının 6. haftasında TSİ 23.00'te başlayan karşılaşmalar tamamlandı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T22:23:33+00:00"
-  },
-  {
-   "title": "Beşiktaş, Leverkusen deplasmanından golsüz ve puansız döndü",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu/4155191",
-   "summary": "UEFA Avrupa Ligi'nin 6. haftasında Almanya'da Bayer Leverkusen'e 4-0 yenilen Beşiktaş, organizasyonda ikinci yenilgisini aldı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T22:06:42+00:00"
-  },
-  {
-   "title": "UEFA Konferans Ligi'nin 5. haftası, 8 maçla sona erdi",
-   "link": "https://www.aa.com.tr/tr/spor/uefa-konferans-liginin-5-haftasi-8-macla-sona-erdi/4155188",
-   "summary": "Avrupa futbolunun kulüp düzeyindeki üç numaralı turnuvasının 5. haftasında TSİ 23.00'te başlayan karşılaşmalar tamamlandı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T22:05:25+00:00"
-  },
-  {
-   "title": "İsrail'in yeni hükümetinde kimler yer alıyor?",
-   "link": "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o?at_medium=RSS&at_campaign=rss",
-   "summary": "İsrail'in yeni başbakanı olan Eisenkot, uzun yıllardır ülke siyasetinin en etkili isimlerinden biri olan Binyamin Netanyahu'yu görevden uzaklaştırma hedefi etrafında birleşen, soldan sağa uzanan geniş bir koalisyona…",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4a4/live/d7145950-f4e1-11f1-a177-cdd300155b36.jpg",
-   "published": "2026-12-10T21:54:44+00:00"
-  },
-  {
-   "title": "Fitch, küresel ekonomik büyüme tahminini yükseltti",
-   "link": "https://www.aa.com.tr/tr/ekonomi/fitch-kuresel-ekonomik-buyume-tahminini-yukseltti/4155159",
-   "summary": "Uluslararası kredi derecelendirme kuruluşu Fitch Ratings, dünya ekonomisine ilişkin büyüme tahminlerini 2026 ve 2027 yılları için 0,2'şer puan artırarak sırasıyla yüzde 2,8 ve yüzde 2,7'ye yükseltti.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T21:16:41+00:00"
-  },
-  {
-   "title": "UEFA Avrupa Ligi'nin 6. haftasında 9 maç sona erdi",
-   "link": "https://www.aa.com.tr/tr/spor/uefa-avrupa-liginin-6-haftasinda-9-mac-sona-erdi/4155090",
-   "summary": "Avrupa futbolunun kulüp düzeyindeki iki numaralı turnuvasının 6. haftasında TSİ 20.45'te başlayan karşılaşmalar tamamlandı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T20:21:54+00:00"
-  },
-  {
-   "title": "Fenerbahçe Tarfin, Anadolu Efes'i 86-79 mağlup etti",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-tarfin-anadolu-efesi-86-79-maglup-etti/4155069",
-   "summary": "Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Fenerbahçe Tarfin, sahasında Anadolu Efes'i 86-79 mağlup etti.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T20:08:33+00:00"
-  },
-  {
-   "title": "Trabzonspor, UEFA Konferans Ligi'nde ilk 8 yolunda",
-   "link": "https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-ilk-8-yolunda/4155047",
-   "summary": "Trabzonspor, UEFA Konferans Ligi'nin beşinci haftasında Çekya'nın Jablonec takımını 2-0 yenerek ilk 8 yolunda büyük avantaj elde etti.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T19:40:32+00:00"
-  },
-  {
-   "title": "ABD'de FDIC, GENIUS Yasası kapsamındaki sabitcoin düzenlemesini onayladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/abdde-fdic-genius-yasasi-kapsamindaki-sabitcoin-duzenlemesini-onayladi/4155037",
-   "summary": "ABD Federal Mevduat Sigorta Kurumu (FDIC) Yönetim Kurulu, \"GENIUS\" olarak adlandırılan, ABD Sabitcoinleri İçin Ulusal İnovasyonun Yönlendirilmesi ve Kurulması Yasası kapsamındaki gereklilikleri hayata geçiren nihai…",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T19:31:26+00:00"
-  },
-  {
-   "title": "Türkiye ile AB arasında tarım ve gıda alanında işbirliği Brüksel'de ele alındı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/turkiye-ile-ab-arasinda-tarim-ve-gida-alaninda-isbirligi-brukselde-ele-alindi/4155011",
-   "summary": "Türkiye'nin AB nezdindeki Daimi Temsilcisi Büyükelçi Yaprak Balkan, rekabetçi, sürdürülebilir ve dayanıklı tarımsal değer zincirleri oluşturmanın Türkiye ile AB'nin ortak çıkarına olduğunu belirtti.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T18:53:58+00:00"
-  },
-  {
-   "title": "Hazine ve Maliye Bakanı Şimşek: 2027'de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz",
-   "link": "https://www.aa.com.tr/tr/ekonomi/hazine-ve-maliye-bakani-simsek-2027de-cok-daha-guclu-bir-sekilde-reel-sektoru-onceliklendirecegiz/4155001",
-   "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, \"2027'de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.\" dedi.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T18:38:24+00:00"
-  },
-  {
-   "title": "IBM, kuantum bilişimden 10 yıl içinde yıllık 30 milyar dolarlık gelir potansiyeli öngörüyor",
-   "link": "https://www.aa.com.tr/tr/ekonomi/ibm-kuantum-bilisimden-10-yil-icinde-yillik-30-milyar-dolarlik-gelir-potansiyeli-ongoruyor/4154966",
-   "summary": "ABD merkezli teknoloji şirketi IBM, 2030'a kadar yıllık yaklaşık 5 milyar dolarlık iş hacmine ulaşmayı, 10 yıl içinde de kuantum bilişim alanında yıllık 30 milyar dolarlık gelir potansiyeli öngördüğünü duyurdu.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T17:57:44+00:00"
-  },
-  {
-   "title": "Putin: Doğu Ukrayna'nın fethi 'kaçınılmaz'",
-   "link": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss",
-   "summary": "Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna'da savaşa devam edeceğini söyledi.",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ec0/live/53158750-f4af-11f1-adce-d13ac0b54061.jpg",
-   "published": "2026-12-10T15:36:08+00:00"
-  },
-  {
-   "title": "Borsa günü yükselişle tamamladı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4154804",
-   "summary": "Borsa İstanbul'da BIST 100 endeksi, günü yüzde 0,25 değer kazanarak 10.839,46 puandan tamamladı.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-10T15:29:36+00:00"
-  },
-  {
-   "title": "FIBA Genel Sekreteri Zagklis, NBA Avrupa Ligi'nin 2027-2028 sezonunda başlayacağını yineledi",
-   "link": "https://www.aa.com.tr/tr/dunyadan-spor/fiba-genel-sekreteri-zagklis-nba-avrupa-liginin-2027-2028-sezonunda-baslayacagini-yineledi/4154754",
-   "summary": "Uluslararası Basketbol Federasyonu (FIBA) Genel Sekreteri Andreas Zagklis, Amerikan Basketbol Ligi (NBA) ile FIBA'nın kuracağı NBA Avrupa Ligi'nin planlandığı gibi 2027-2028 sezonunda başlayacağını söyledi.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T15:01:39+00:00"
-  },
-  {
-   "title": "NASA'nın Ay Üssü projesi: İtalya'da üretilecek 'astronot evi' hakkında bilinenler",
-   "link": "https://www.bbc.com/turkce/articles/c9kgm745nvgvo?at_medium=RSS&at_campaign=rss",
-   "summary": "NASA'nın Ay'da kurmayı planladığı, astronotların yaşayıp araştırma yapması ve ileride derin uzay keşiflerine yardımcı olması planlanan Ay Üssü'nde kullanılacak ilk \"evin\" İtalya'da yapılması için anlaşmaya varıldı.",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/092d/live/8e9e4990-f4a7-11f1-8a37-6ddfb44ce7fc.png",
-   "published": "2026-12-10T14:40:10+00:00"
-  },
-  {
-   "title": "Trendyol Süper Lig'de 17, 18 ve 19. hafta programları açıklandı",
-   "link": "https://www.aa.com.tr/tr/spor/trendyol-super-ligde-17-18-ve-19-hafta-programlari-aciklandi/4154708",
-   "summary": "",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T14:37:23+00:00"
-  },
-  {
-   "title": "Milli tekvandocular, Grand Slam Challenge Turnuvası'nın ikinci gününde 2 madalya aldı",
-   "link": "https://www.aa.com.tr/tr/spor/milli-tekvandocular-grand-slam-challenge-turnuvasinin-ikinci-gununde-2-madalya-aldi/4154616",
-   "summary": "Tekvando Grand Slam Challenge Turnuvası'na katılan milli sporculardan Zehra Begüm Kavukcuoğlu gümüş, Sude Yaren Uzunçavdar ise bronz madalya kazandı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T13:40:05+00:00"
-  },
-  {
-   "title": "Süper Lig'de 15. hafta karşılaşmalarında düdük çalacak hakemler açıklandı",
-   "link": "https://www.aa.com.tr/tr/spor/super-ligde-15-hafta-karsilasmalarinda-duduk-calacak-hakemler-aciklandi/4154167",
-   "summary": "Trendyol Süper Lig'de 15. hafta maçlarını yönetecek hakemler belli oldu.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T09:14:16+00:00"
-  },
-  {
-   "title": "Down sendromlu yüzücü Alperen Menç'in yeni hedefi Avrupa ve dünya şampiyonluğu",
-   "link": "https://www.aa.com.tr/tr/spor/down-sendromlu-yuzucu-alperen-mencin-yeni-hedefi-avrupa-ve-dunya-sampiyonlugu/4154146",
-   "summary": "Down Sendromlular Dünya Yüzme Şampiyonası'nda üçüncülük elde eden ve katıldığı organizasyonlarda 150'den fazla altın madalya kazanan milli sporcu Alperen Menç, Avrupa ve dünya şampiyonu olmak için çalışmalarını…",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T09:06:01+00:00"
-  },
-  {
-   "title": "Fazla mı yıkanıyorsunuz? Duşla ilgili yanlış inanışlar",
-   "link": "https://www.bbc.com/turkce/articles/cr5y1zdj4g0po?at_medium=RSS&at_campaign=rss",
-   "summary": "TikTok'ta milyarlarca görüntüleme toplayan #ShowerTok etiketi altında, influencer'lar mütevazı duşu ayrıntılı bir güzellik ritüeline dönüştürüyor. Peki tüm bu ekstra adımlar ve ürünler cildimize gerçekten fayda sağlıyor…",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b782/live/c2204310-ecc6-11f1-99a1-253766e7ad8b.jpg",
-   "published": "2026-12-10T08:55:01+00:00"
-  },
-  {
-   "title": "Türkiye'de her 10 kişiden 4'ü takım tutmuyor",
-   "link": "https://www.aa.com.tr/tr/spor/turkiyede-her-10-kisiden-4u-takim-tutmuyor/4154000",
-   "summary": "Türkiye'de geçen yıl 15 ve daha yukarı yaştaki her 10 kişiden 4'ünün takım tutmadığı belirlenirken kadınlarda bu oranın yüzde 54,1 olduğu görüldü.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T08:11:03+00:00"
-  },
-  {
-   "title": "Çorum FK, Süper Lig'de Amed Sportif Faaliyetler ile karşılaşacak",
-   "link": "https://www.aa.com.tr/tr/spor/corum-fk-super-ligde-amed-sportif-faaliyetler-ile-karsilasacak/4153902",
-   "summary": "Arca Çorum FK, Trendyol Süper Lig'in 15. haftasında evinde Amed Sportif Faaliyetler ile karşılaşacak.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T07:05:00+00:00"
-  },
-  {
-   "title": "Beşiktaş Fuzul, Avrupa Ligi'nde Dubai Basketbol'a konuk olacak",
-   "link": "https://www.aa.com.tr/tr/spor/besiktas-fuzul-avrupa-liginde-dubai-basketbola-konuk-olacak/4153881",
-   "summary": "Beşiktaş Fuzul, Basketbol Avrupa Ligi'nin (EuroLeague) 16. haftasında Birleşik Arap Emirlikleri temsilcisi Dubai Basketbol'a konuk olacak.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T06:50:42+00:00"
-  },
-  {
-   "title": "Süper Lig'de 15. hafta heyecanı başlayacak",
-   "link": "https://www.aa.com.tr/tr/spor/super-ligde-15-hafta-heyecani-baslayacak/4153818",
-   "summary": "Trendyol Süper Lig'de 15. haftanın perdesi oynanacak tek maçla açılacak.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-10T05:36:50+00:00"
-  },
-  {
-   "title": "UEFA Şampiyonlar Ligi'nde 6. hafta maçları tamamlandı",
-   "link": "https://www.aa.com.tr/tr/spor/uefa-sampiyonlar-liginde-6-hafta-maclari-tamamlandi/4153755",
-   "summary": "Avrupa futbolunun kulüp düzeyindeki bir numaralı turnuvasının 6. haftasında 9 maç oynandı.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-09T22:16:07+00:00"
   }
  ]
 }
