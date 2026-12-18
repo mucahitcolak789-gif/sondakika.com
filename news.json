@@ -1,6 +1,69 @@
 {
- "updated": "2026-12-17T23:45:30.072534+00:00",
+ "updated": "2026-12-18T02:46:57.941931+00:00",
  "items": [
+  {
+   "title": "Eskişehirde alkollü sürücü park halindeki 4 araca çarptı",
+   "link": "https://www.trthaber.com/haber/turkiye/eskisehirde-alkollu-surucu-park-halindeki-4-araca-carpti-967003.html",
+   "summary": "Eskişehir'in Odunpazarı ilçesinde alkollü sürücünün kullandığı otomobil, park halindeki 4 araca çarptı.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-18T01:54:00+00:00"
+  },
+  {
+   "title": "BM'den beş ülkeye iklim değişikliğinin yıkıcı etkilerini telafi etmek için mali destek",
+   "link": "https://www.bbc.com/turkce/articles/cmkgkkr0gl7xo?at_medium=RSS&at_campaign=rss",
+   "summary": "İklim değişikliğine bağlı kayıp ve zararların etkilerini hafifletmek amacıyla mali destek almaya hak kazanan ilk beş ülkeye onay çıktı.",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
+   "published": "2026-12-18T00:55:20+00:00"
+  },
+  {
+   "title": "Tarih öncesindeki dev eklembacaklılar ne kadar büyüktü?",
+   "link": "https://www.bbc.com/turkce/articles/c3pw44jnxknvo?at_medium=RSS&at_campaign=rss",
+   "summary": "İlk dinozorun ortaya çıkmasından milyonlarca yıl önce, Dünya'ya kutup ayıları kadar büyük dev eklembacaklılar hükmediyordu. Peki bu canlılar neye benziyordu?",
+   "source": "BBC Türkçe",
+   "category": "Dünya",
+   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ee0e/live/e4314d70-fa75-11f1-b462-6bbda1ac84cb.png",
+   "published": "2026-12-18T00:51:32+00:00"
+  },
+  {
+   "title": "Tayvanlı şirket TSMC, ABD'deki yeni fabrikasında 2 nanometre çipler üretecek",
+   "link": "https://www.aa.com.tr/tr/bilim-teknoloji/tayvanli-sirket-tsmc-abddeki-yeni-fabrikasinda-2-nanometre-cipler-uretecek/4163296",
+   "summary": "Dünyanın en büyük çip üreticisi Tayvanlı TSMC, ABD'nin Texas eyaletinde kuracağı fabrikada ileri teknoloji 2 nanometre çipler üretmeyi planlıyor.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-18T00:19:00+00:00"
+  },
+  {
+   "title": "Suudi Arabistan'ın Necran bölgesinde erken uyarı sistemi devreye alındı",
+   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-necran-bolgesinde-erken-uyari-sistemi-devreye-alindi/4163295",
+   "summary": "Suudi Arabistan'ın güneyindeki Necran bölgesinde olası bir tehlikeye karşı erken uyarı sisteminin devreye alındığı bildirildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-17T23:49:59+00:00"
+  },
+  {
+   "title": "Küba, ABD'nin olası askeri operasyonuna tüm gücüyle karşılık verecek",
+   "link": "https://www.aa.com.tr/tr/dunya/kuba-abdnin-olasi-askeri-operasyonuna-tum-gucuyle-karsilik-verecek/4163291",
+   "summary": "Küba, ABD'nin adaya yönelik saldırı tehditlerini reddederek olası bir askeri operasyona \"tüm gücüyle karşılık vereceğini\" yineledi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-17T23:11:46+00:00"
+  },
+  {
+   "title": "ABD'de ülkeye gelenlerden daha fazla kişi ayrıldı, nüfus artışı yavaşladı",
+   "link": "https://www.aa.com.tr/tr/dunya/abdde-ulkeye-gelenlerden-daha-fazla-kisi-ayrildi-nufus-artisi-yavasladi/4163289",
+   "summary": "ABD'den ayrılanların sayısı ülkeye gelenleri aşarken, ülke nüfusundaki artış hızı son bir yılda yavaşladı.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-17T22:56:07+00:00"
+  },
   {
    "title": "Trabzonspor, UEFA Konferans Liginde son 16 turuna yükseldi",
    "link": "https://www.trthaber.com/haber/spor/trabzonspor-uefa-konferans-liginde-son-16-turuna-yukseldi-967002.html",
@@ -384,7 +447,7 @@
    "link": "https://www.aa.com.tr/tr/spor/ispanyol-futbolunun-gelisimi-icin-son-5-yilda-49-kulube-1-milyar-883-milyon-400-bin-avro-aktarildi/4163101",
    "summary": "LaLiga ve CVC Capital Partners'ın İspanyol futbolunu desteklemek için beş yıl önce başlattığı \"LaLiga Impulso\" girişimi kapsamında, 49 kulübe toplam 1 milyar 883 milyon 400 bin avro kaynak sağlandığı açıklandı.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Spor",
    "image": null,
    "published": "2026-12-17T17:45:11+00:00"
   },
@@ -447,7 +510,7 @@
    "link": "https://www.aa.com.tr/tr/spor/profesyonel-lig-maclarinda-abdullah-kigili-icin-saygi-durusunda-bulunulacak/4163067",
    "summary": "Türkiye Futbol Federasyonu (TFF), 18-21 Aralık tarihleri arasında oynanacak tüm profesyonel lig maçlarında, Abdullah Kiğılı için saygı duruşunda bulunulacağını duyurdu.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Spor",
    "image": null,
    "published": "2026-12-17T17:05:36+00:00"
   },
@@ -551,15 +614,6 @@
    "published": "2026-12-17T16:07:39+00:00"
   },
   {
-   "title": "MSB, Fırtına Obüsü'nün ateşleme görüntüsünü paylaştı",
-   "link": "https://www.aa.com.tr/tr/gundem/msb-firtina-obusunun-atesleme-goruntusunu-paylasti/4163009",
-   "summary": "Milli Savunma Bakanlığı (MSB), Fırtına Obüsü'nün ateşleme görüntüsünü paylaştı.",
-   "source": "AA",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-17T16:06:16+00:00"
-  },
-  {
    "title": "Belçika'da geçici hükümet erken seçim sürecinin önünü açtı",
    "link": "https://www.aa.com.tr/tr/dunya/belcikada-gecici-hukumet-erken-secim-surecinin-onunu-acti/4163006",
    "summary": "Belçika'da geçici başbakanlık görevini sürdüren Bart De Wever, Federal Parlamento'nun kendiliğinden feshine ve erken seçimlere yol açacak Anayasa'da değişiklik yapılmasına yönelik çalışmalara başladıklarını açıkladı.",
@@ -641,15 +695,6 @@
    "published": "2026-12-17T15:29:00+00:00"
   },
   {
-   "title": "İsrail, Almanya'ya 5 milyar dolarlık hassas güdümlü füze satışı anlaşmasını imzaladı",
-   "link": "https://www.aa.com.tr/tr/dunya/israil-almanyaya-5-milyar-dolarlik-hassas-gudumlu-fuze-satisi-anlasmasini-imzaladi/4162963",
-   "summary": "İsrail, Almanya ile bugüne kadarki en büyük savunma ihracatı anlaşmalarından biri olan yaklaşık 5 milyar dolarlık hassas güdümlü füze satışı anlaşmasını imzaladığını duyurdu.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-17T15:22:56+00:00"
-  },
-  {
    "title": "BM'ye üye 75 ülkeden İsrail'e Suriye'nin güneyinde 1974 anlaşmasına tam olarak uyma çağrısı",
    "link": "https://www.trthaber.com/haber/dunya/bmye-uye-75-ulkeden-israile-suriyenin-guneyinde-1974-anlasmasina-tam-olarak-uyma-cagrisi-966979.html",
    "summary": "Birleşmiş Milletlere BM üye 75 ülke ve uluslararası kuruluş, Suriyenin güneyinde İsrail işgaline son verilmesini isteyen 1974 tarihli Kuvvetlerin Ayrıştırılması Anlaşmasına bütünüyle riayet edilmesi çağrısında bulundu.",
@@ -729,15 +774,6 @@
    "category": "Gündem",
    "image": null,
    "published": "2026-12-17T14:07:00+00:00"
-  },
-  {
-   "title": "Gazze'de İsrail'in evsiz bıraktığı Filistinli aileler, çocuklarını korumak için su basan çadırlarda sabahlıyor",
-   "link": "https://www.aa.com.tr/tr/dunya/gazzede-israilin-evsiz-biraktigi-filistinli-aileler-cocuklarini-korumak-icin-su-basan-cadirlarda-sabahliyor/4162868",
-   "summary": "İsrail'in ateşkese rağmen insani yardım girişini kısıtlamayı sürdürdüğü Gazze Şeridi'nde, saldırılarda evlerini kaybeden Filistinli aileler, yağışların yol açtığı su baskınları sonucu sular altında kalan çadırlarda…",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-17T14:04:15+00:00"
   },
   {
    "title": "Tokat'ta iş yerinde patlama",
@@ -1235,15 +1271,6 @@
    "published": "2026-12-17T06:19:57+00:00"
   },
   {
-   "title": "Çift akciğer nakliyle hayata tutunan bebeğin ailesi: 'Onunla vedalaşmıştık'",
-   "link": "https://www.bbc.com/turkce/articles/c539ggn1n2d1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Bebek Julieta, doktorların dünyanın en genç akciğer donörlerinden biri olan bir bebekten alınan iki akciğerin nakledilmesiyle beş aylıkken hayata tutundu.",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/133c/live/f9a10240-f94e-11f1-a11e-7d1d67700488.jpg",
-   "published": "2026-12-17T06:13:33+00:00"
-  },
-  {
    "title": "Erdoğan-Trump görüşmesinden sonra F-35 süreci nasıl ilerleyecek?",
    "link": "https://www.bbc.com/turkce/articles/ckyvdrvlj5plo?at_medium=RSS&at_campaign=rss",
    "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın ABD dönüşünde yaptığı açıklamalar, Ankara-Washington-Moskova hattında uzun süredir devam eden diplomatik görüşmelerin geldiği aşamayı göstermesi açısından önemli oldu. Peki süreç…",
@@ -1323,33 +1350,6 @@
    "category": "Spor",
    "image": null,
    "published": "2026-12-16T13:54:00+00:00"
-  },
-  {
-   "title": "18 bin tonu aşkın buğday nasıl kayboldu, depolar nasıl denetleniyor?",
-   "link": "https://www.bbc.com/turkce/articles/c6x2e9rx101jo?at_medium=RSS&at_campaign=rss",
-   "summary": "Muş ve Van'daki lisanslı depolarda 18 bin tonu aşkın buğdayın kaybolması, Türkiye'deki lisanslı depoculuk sisteminin güvenliğini ve denetimlerin yeterliliğini yeniden gündeme getirdi. BBC Türkçe'ye konuşan Ziraat…",
-   "source": "BBC Türkçe",
-   "category": "Dünya",
-   "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc19/live/9dbfb690-f946-11f1-a11e-7d1d67700488.jpg",
-   "published": "2026-12-16T13:12:04+00:00"
-  },
-  {
-   "title": "Fenerbahçe Futbol Direktörü Oğuz Çetin'in hedefi akademiye oyun kimliği kazandırmak",
-   "link": "https://www.aa.com.tr/tr/spor/fenerbahce-futbol-direktoru-oguz-cetinin-hedefi-akademiye-oyun-kimligi-kazandirmak/4161161",
-   "summary": "Fenerbahçe Futbol Direktörü Oğuz Çetin, akademideki futbolculara bir oyun kimliği kazandırmak istediklerini söyledi.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-16T11:01:41+00:00"
-  },
-  {
-   "title": "Konyaspor'da ara transfer dönemi hızlı geçecek",
-   "link": "https://www.aa.com.tr/tr/spor/konyasporda-ara-transfer-donemi-hizli-gececek/4161134",
-   "summary": "Konyaspor Kulübü Genel Sekreteri ve Basın Sözcüsü Cengiz Yönet, ara transfer döneminde 3-4 oyuncuyu kadrolarına katmayı planladıklarını söyledi.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-16T10:42:07+00:00"
   }
  ]
 }
