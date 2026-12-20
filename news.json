@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-20T00:24:36.776924+00:00",
+ "updated": "2026-12-20T05:28:29.989422+00:00",
  "items": [
+  {
+   "title": "Van'da görevi başında rahatsızlanan asker şehit oldu",
+   "link": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+   "summary": "Milli Savunma Bakanlığı, Van Başkale'de görevi başında rahatsızlanarak hastaneye sevk edilen Piyade Er Mehmet Emin Topuz'un, tüm müdahalelere rağmen kurtarılamayarak şehit olduğunu bildirdi.",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-20T04:16:00+00:00"
+  },
+  {
+   "title": "Arjantin'den Türkiye'ye iadesi sağlanan suç örgütü elebaşı Camgöz'ü taşıyan uçak İstanbul Havalimanı'na indi",
+   "link": "https://www.aa.com.tr/tr/gundem/arjantinden-turkiyeye-iadesi-saglanan-suc-orgutu-elebasi-camgozu-tasiyan-ucak-istanbul-havalimanina-indi-/4164878",
+   "summary": "Brezilya ve Arjantin güvenlik birimleriyle yapılan işbirliği sonucunda Arjantin'de yakalanan ve Türkiye'ye iadesi sağlanan suç örgütü elebaşı Lider Camgöz'ü taşıyan uçak, İstanbul Havalimanı'na indi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-20T01:50:15+00:00"
+  },
+  {
+   "title": "Haaretz yazarı: İsrail'in BM askerlerine ölümcül saldırısı Suriye'den çekilme çağrılarını güçlendirdi",
+   "link": "https://www.aa.com.tr/tr/dunya/haaretz-yazari-israilin-bm-askerlerine-olumcul-saldirisi-suriyeden-cekilme-cagrilarini-guclendirdi/4164876",
+   "summary": "İsrail'deki Haaretz gazetesi yazarı Zvi Barel, İsrail ordusunun Suriye'nin güneyindeki BM yerleşkesine düzenlediği saldırının, Türkiye'nin Suriye'deki siyasi-ekonomik varlığını güçlendirdiğini ileri sürdü.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-20T01:46:36+00:00"
+  },
+  {
+   "title": "ABD Kongre üyesi Massie, İsrail lobisinin kendisine karşı 30 milyon dolar harcadığını söyledi",
+   "link": "https://www.aa.com.tr/tr/dunya/abd-kongre-uyesi-massie-israil-lobisinin-kendisine-karsi-30-milyon-dolar-harcadigini-soyledi/4164875",
+   "summary": "ABD'de Cumhuriyetçi Temsilciler Meclisi üyesi Thomas Massie, İsrail yanlısı lobi gruplarının kendisinin yeniden seçilmesini engellemek için yaklaşık 30 milyon dolar harcadığını söyledi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-20T01:44:44+00:00"
+  },
+  {
+   "title": "Avustralya'da perakende zincirleri ALDI ve Kmart siber güvenlik ihlallerinden etkilendi",
+   "link": "https://www.aa.com.tr/tr/dunya/avustralyada-perakende-zincirleri-aldi-ve-kmart-siber-guvenlik-ihlallerinden-etkilendi/4164874",
+   "summary": "Avustralya'da şirketleri hedef alan siber saldırılar artarken ülkenin önde gelen perakende zincirlerinden ALDI ve Kmart'ın siber güvenlik ihlallerinden etkilendiği bildirildi.",
+   "source": "AA",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-20T01:42:01+00:00"
+  },
   {
    "title": "Anthropic, Claude'un büyük dil modellerinin ön eğitimi araştırmalarında kullanımını kısıtlayacak",
    "link": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-claudeun-buyuk-dil-modellerinin-on-egitimi-arastirmalarinda-kullanimini-kisitlayacak/4164855",
@@ -36,6 +81,15 @@
    "category": "Gündem",
    "image": null,
    "published": "2026-12-19T22:16:20+00:00"
+  },
+  {
+   "title": "Van'da 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
+   "link": "https://www.trthaber.com/haber/turkiye/vanda-57-buyuklugunde-deprem-5-kisi-yaralandi-967203.html",
+   "summary": "Van'ın Muradiye ilçesi merkezli 5,7 büyüklüğünde deprem oldu. İçişleri Bakanı Çiftçi, depremde 5 kişinin yaralandığını açıkladı. Saha tarama çalışmalarına destek vermek üzere Erzurum, Bitlis, Hakkari ve Diyarbakır'dan…",
+   "source": "TRT Haber",
+   "category": "Gündem",
+   "image": null,
+   "published": "2026-12-19T21:49:00+00:00"
   },
   {
    "title": "Eli kanlı Netanyahu'nun siyasi enkazında protesto nöbeti",
@@ -429,7 +483,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/isvecte-yuzlerce-kisi-israilin-bati-seriayi-ilhak-planina-karsi-yurudu/4164677",
    "summary": "İsveç'in başkenti Stockholm'de yüzlerce kişi, İsrail'in işgal altındaki Batı Şeria'yı ilhak etme planını protesto etmek amacıyla yürüyüş düzenledi.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Dünya",
    "image": null,
    "published": "2026-12-19T15:02:30+00:00"
   },
@@ -474,7 +528,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/suriye-4-baris-gucu-askerinin-oldurulmesine-dair-bm-liderliginde-uluslararasi-bagimsiz-sorusturma-talep-etti/4164660",
    "summary": "Suriye Dışişleri Bakanı Esad Hasan Şeybani, İsrail’in saldırısında barış gücünden 4 askerin öldürülmesi konusunda Birleşmiş Milletler (BM) liderliğinde bağımsız bir soruşturma açılması çağrısında bulundu.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Dünya",
    "image": null,
    "published": "2026-12-19T14:28:17+00:00"
   },
@@ -483,7 +537,7 @@
    "link": "https://www.aa.com.tr/tr/dunya/kosovada-escinsel-evliligin-taninmasina-imkan-saglayacak-tasariya-karsi-protesto-duzenlendi/4164657",
    "summary": "Kosova hükümetinin onaylayarak görüşülmek üzere Meclise gönderdiği Medeni Kanun Tasarısı'nın eşcinsel evliliğin tanınmasına imkan sağlayacak hükmünü içeren \"evlilik\" maddesine karşı başkent Priştine'de protesto…",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Dünya",
    "image": null,
    "published": "2026-12-19T14:25:29+00:00"
   },
@@ -501,7 +555,7 @@
    "link": "https://www.aa.com.tr/tr/spor/istanbul-basaksehir-ile-erzurumspor-fk-1-1-berabere-kaldi/4164643",
    "summary": "Trendyol Süper Lig'in 16. haftasında İstanbul Başakşehir ile Erzurumspor FK ​​​​​​​1-1 berabere kaldı.",
    "source": "AA",
-   "category": "Gündem",
+   "category": "Spor",
    "image": null,
    "published": "2026-12-19T13:55:34+00:00"
   },
@@ -857,15 +911,6 @@
    "published": "2026-12-19T08:45:22+00:00"
   },
   {
-   "title": "İran: Hürmüz Boğazında 2 petrol tankeri mayına çarparak patladı",
-   "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carparak-patladi-967155.html",
-   "summary": "İran Devrim Muhafızları Ordusu, Hürmüz Boğazı'nda \"izinsiz güzergahı\" kullanan 2 petrol tankerinin deniz mayınına çarparak patladığını duyurdu.",
-   "source": "TRT Haber",
-   "category": "Gündem",
-   "image": null,
-   "published": "2026-12-19T08:45:00+00:00"
-  },
-  {
    "title": "Almanya'da Sol Parti'nin cumhurbaşkanı adayı Seda Başay-Yıldız kimdir?",
    "link": "https://www.bbc.com/turkce/articles/cqn700345y3ko?at_medium=RSS&at_campaign=rss",
    "summary": "Almanya'da aşırı sağcı teröre karşı mücadele eden Türkiye kökenli avukat Seda Başay-Yıldız cumhurbaşkanlığına aday gösterildi. Yıldız, AfD'nin güçlenmesinden endişe duyduğunu ama bunun onu cumhurbaşkanlığını üstlenmek…",
@@ -1026,33 +1071,6 @@
    "category": "Ekonomi",
    "image": null,
    "published": "2026-12-19T07:08:11+00:00"
-  },
-  {
-   "title": "ABD'li Demokrat Senatör: ABD'nin İsrail'e 6 milyar dolarlık saldırı silahları gönderme kararını kınıyorum",
-   "link": "https://www.aa.com.tr/tr/dunya/abdli-demokrat-senator-abdnin-israile-6-milyar-dolarlik-saldiri-silahlari-gonderme-kararini-kiniyorum/4164380",
-   "summary": "ABD'li Demokrat Senatör Jeanne Shaheen, ABD Dışişleri Bakanlığının İsrail'e 6 milyar dolarlık saldırı silahları gönderme kararını kınadığını belirterek, İsrail'i saldırılarını sürdürdüğü Gazze'de ateşkese uymaya çağırdı.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-19T06:49:44+00:00"
-  },
-  {
-   "title": "Eski ABD Kongre üyesi Gaetz'den \"İsrail için artık Amerikan kanı akmasın\" mesajı",
-   "link": "https://www.aa.com.tr/tr/dunya/eski-abd-kongre-uyesi-gaetzden-israil-icin-artik-amerikan-kani-akmasin-mesaji/4164378",
-   "summary": "ABD Başkanı Donald Trump tarafından Adalet Bakanlığına aday gösterilen ancak hakkındaki tartışmalar nedeniyle adaylıktan çekilen eski Kongre üyesi Matt Gaetz, \"İsrail için artık Amerikan kanı akmasın.\" dedi.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-19T06:44:13+00:00"
-  },
-  {
-   "title": "Suudi Arabistan'ın Cazan ve Necran kentlerinde saldırı tehdidine karşı erken uyarı sistemi devreye girdi",
-   "link": "https://www.aa.com.tr/tr/dunya/suudi-arabistanin-cazan-ve-necran-kentlerinde-saldiri-tehdidine-karsi-erken-uyari-sistemi-devreye-girdi/4164376",
-   "summary": "Yemen'deki İran destekli Husilerin hedefindeki Suudi Arabistan'ın Cazan ve Necran kentlerinde saldırı tehdidine karşı erken uyarı sisteminin devreye alındığı bildirildi.",
-   "source": "AA",
-   "category": "Dünya",
-   "image": null,
-   "published": "2026-12-19T06:39:20+00:00"
   },
   {
    "title": "NBA'de Rockets, Alperen Şengün'ün 25 sayıyla oynadığı maçta Grizzlies'ı yendi",
@@ -1332,24 +1350,6 @@
    "category": "Spor",
    "image": null,
    "published": "2026-12-18T13:53:29+00:00"
-  },
-  {
-   "title": "Yeni ve klasik otomobiller Doğu Anadolu Otoshow Fuarı'nda görücüye çıktı",
-   "link": "https://www.aa.com.tr/tr/ekonomi/yeni-ve-klasik-otomobiller-dogu-anadolu-otoshow-fuarinda-gorucuye-cikti/4163911",
-   "summary": "Erzurum'da, birçok yeni ve klasik model aracın sergilendiği \"Doğu Anadolu Erzurum Otoshow Fuarı\"nın açılışı yapıldı.",
-   "source": "AA",
-   "category": "Ekonomi",
-   "image": null,
-   "published": "2026-12-18T13:52:09+00:00"
-  },
-  {
-   "title": "Samsunspor Teknik Direktörü Bjelica'dan transfer açıklaması",
-   "link": "https://www.aa.com.tr/tr/spor/samsunspor-teknik-direktoru-bjelicadan-transfer-aciklamasi/4163901",
-   "summary": "Trendyol Süper Lig ekiplerinden Samsunspor'un teknik direktörü Nenad Bjelica, takımı güçlendirmek amacıyla dört veya beş transfer yapabileceklerini belirtti.",
-   "source": "AA",
-   "category": "Spor",
-   "image": null,
-   "published": "2026-12-18T13:45:53+00:00"
   }
  ]
 }
